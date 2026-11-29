@@ -307,6 +307,7 @@ assert '<span class="e">\' + o[0]' not in fit
 fit = fit.replace("var cta = document.querySelector('#lsNext .ls-cta'); if (cta) cta.style.display = 'none';   /* one WhatsApp button at the end */", "")
 import quiz_contact; fit = quiz_contact.apply(fit)   # name + WhatsApp at steps 3-4, Fireberry right after (19.11)
 import quiz_tiers; fit = quiz_tiers.apply(fit)     # hot / warm / cold end screens, hot → booking link (24.11)
+import quiz_pre; fit = quiz_pre.apply(fit)         # pre-meeting link ?pre=<account id> + done marker (28.11)
 our = r'''
 /* ===== club-vsl: our working parts (kept from v1) ===== */
 (function(){
@@ -447,6 +448,7 @@ our = r'''
 })();
 '''
 k = s.rindex('})();\n</script>')
+our = quiz_pre.apply_our(our)   # PRE flag + open the quiz right away on ?pre= (28.11)
 s = s[:k] + '})();\n' + our + '</script>' + s[k + len('})();\n</script>'):]
 open(R + 'clubvsl/index.html', 'w', encoding='utf-8').write(s)
 
