@@ -840,6 +840,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
     /* ===== hot / warm / cold (Aviv 24.11) ===== */
     var TIERS = !!CFG.TIERS || /[?&]cal=1\b/.test(location.search);
     var BOOK = 'https://aviv.webi-web.com/book';
+    var WA_COLD = 'https://wa.me/972539415600?text=' + encodeURIComponent('היי, אני רוצה לעבור התאמה למועדון האיקומרס ולקבוע שיחת זום.');
     function ans(k){
       for (var i = 0; i < N; i++) if (Q[i].k === k){
         var q = Q[i]; if (!q.o || !A[i]) return -1;
@@ -858,7 +859,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
       if (dec === 3) cold.push('ההחלטה לא בידיים שלו');
       if (rdy === 3) cold.push('רק בודק');
       if (zm === 2) cold.push('לא בטוח שרוצה שיחה');
-      if (cold.length) return {t: 'cold', label: 'ליד קר', line: '⚪ ליד קר (' + cold.join(', ') + '): קיבל תוכן חינמי, בלי זום'};
+      if (cold.length) return {t: 'cold', label: 'ליד קר', line: '⚪ ליד קר (' + cold.join(', ') + '): קיבל תכנים + וואטסאפ ל־053-9415600'};
       var miss = [];
       if (!(bud >= 1 && bud <= 4)) miss.push('תקציב עד 5,000');
       if (!(rdy === 0 || rdy === 1)) miss.push('מוכנות 50%');
@@ -869,7 +870,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
       if (nch === 4 || nch < 0) miss.push('סבבה לו גם עכשיו');
       if (!(biz === 0 || biz === 1)) miss.push('עסק אמיתי');
       if (!miss.length) return {t: 'hot', label: 'ליד חם', line: '🔥 ליד חם: קיבל את דף קביעת הפגישה'};
-      return {t: 'warm', label: 'ליד פושר', line: '🟡 ליד פושר (' + miss.join(', ') + '): קיבל תכנים, צריך שנציג יחזור אליו'};
+      return {t: 'warm', label: 'ליד פושר', line: '🟡 ליד פושר (' + miss.join(', ') + '): קיבל את דף קביעת הפגישה'};
     }
     function goTo(sel){ closeQuiz(); var el = document.querySelector(sel); if (el) setTimeout(function(){ el.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 80); }
     function card(n, title, sub, attrs){ return '<' + (attrs.href ? 'a' : 'button type="button"') + ' class="tz-card"' + (attrs.href ? ' href="' + attrs.href + '" target="_blank" rel="noopener"' : '') + (attrs.go ? ' data-go="' + attrs.go + '"' : '') + '><i>' + n + '</i><span><b>' + title + '</b><small>' + sub + '</small></span></' + (attrs.href ? 'a' : 'button') + '>'; }
@@ -880,16 +881,11 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
       var REF = '?ref=club-vsl-' + TR.t;
       if (TR.t === 'cold'){
         box.innerHTML = '<div class="ls-res"><p class="lab">השאלון התקבל</p><h3>תודה ' + first + ', קיבלנו את התשובות</h3>' +
-          '<p class="tz-p">לפי מה שענית, כרגע עוד מוקדם לשיחת התאמה למועדון. כדי שתתחיל נכון, הכנו לך דרך חינמית להבין את התחום לעומק, צעד אחר צעד.</p>' +
-          '<div class="tz-cards">' + card(1, 'הקורס החינמי', '5 שיעורים קצרים: איך עובדת חנות אונליין מאפס', {href: 'https://www.avivmalka.com/course-hadira' + REF}) +
-          card(2, 'הוובינר החינמי הקרוב', 'בשידור חי בזום, עם שאלות ותשובות', {href: 'https://www.avivmalka.com/webinar-live' + REF}) + '</div></div>';
-      } else if (TR.t === 'warm'){
-        box.innerHTML = '<div class="ls-res"><p class="lab">השאלון התקבל</p><h3>תודה ' + first + ', קיבלנו את התשובות</h3>' +
           '<p class="tz-p">מישהו מהצוות יעבור על התשובות שלך ויחזור אליך בוואטסאפ. בינתיים, אלה הדברים ששווה לראות לפני השיחה:</p>' +
           '<div class="tz-cards">' + card(1, 'הסרטון המלא', 'איך עובד המועדון ומה עושים בו בפועל, 17 דקות', {go: '#cvVsl'}) +
           card(2, 'סיפורים של חברי המועדון', 'אנשים שהתחילו מאותה נקודה שלך', {go: '#voices'}) +
           card(3, 'הוובינר החינמי הקרוב', 'בשידור חי בזום, עם שאלות ותשובות', {href: 'https://www.avivmalka.com/webinar-live' + REF}) + '</div>' +
-          '<a class="ls-btn wa" href="' + WA + '" target="_blank" rel="noopener">רוצה לדבר כבר עכשיו? שלח הודעה</a></div>';
+          '<a class="ls-btn wa" href="' + WA_COLD + '" target="_blank" rel="noopener">רוצה לדבר כבר עכשיו? שלח הודעה</a></div>';
         wireCards();
       } else {
         box.innerHTML = '<div class="ls-res"><p class="lab">עברת לשלב הבא</p><h3>' + first + ', בוא נקבע את שיחת ההתאמה</h3>' +
