@@ -72,6 +72,13 @@
       '<span class="go" aria-hidden="true">←</span></a>';
   }
 
+  /* the next webinar, Israel time: 20:00 every day except Friday */
+  function nextWebinar(now){
+    var d = new Date((now || new Date()).toLocaleString('en-US', {timeZone: 'Asia/Jerusalem'})), day = d.getDay(), late = d.getHours() >= 20;
+    if (day === 5 || (day === 4 && late)) return 'במוצאי שבת';
+    return late ? 'מחר' : 'הערב';
+  }
+
   root.innerHTML = '<style>' + css + '</style><main class="wrap">' +
     '<div class="me"><div class="ph"><img src="' + IMG + '" alt="אביב מלכה" width="116" height="116"></div>' +
     '<p class="name">אביב מלכה</p><span class="handle">@aviv_malka7</span><br>' +
@@ -80,7 +87,7 @@
     '<h1>מאיפה <em>מתחילים</em> אצלך?</h1>' +
     '<p class="lead">בחרו את מה שמתאים לכם היום, ושם מחכה המתנה.</p></div>' +
     '<div class="paths">' +
-    path('main', 'beginner', WEBINAR, '🚀', 'מתחילים באיקומרס מאפס', 'וובינר חי וחינמי', 'ביום שלישי ב־18:00. איך בונים חנות אונליין שמכניסה כסף, צעד אחרי צעד.') +
+    path('main', 'beginner', WEBINAR, '🚀', 'מתחילים באיקומרס מאפס', 'וובינר חי וחינמי', nextWebinar() + ' ב־20:00. איך בונים חנות אונליין שמכניסה כסף, צעד אחרי צעד.') +
     path('', 'store-owner', TRAINING, '📈', 'כבר יש לכם חנות פעילה', 'הדרכה: עוד 30% מכירות מאותו אתר', 'הדרכה חינמית עם שינויים שאפשר ליישם באתר כבר מחר.') +
     path('wa', 'whatsapp', WA, '💬', 'רוצים לדבר איתי בפרטי', 'שלחו לי הודעה בוואטסאפ', 'כתבו לי מה אתם צריכים, ואני חוזר אליכם.') +
     '</div>' +
