@@ -213,10 +213,10 @@ section[id],div[id].band{scroll-margin-top:56px}
   <header class="hero">
     <span class="ok"><i>✓</i> <span id="okTxt">השיחה שלך נקבעה</span></span>
     <h1><span id="hName"></span>עד השיחה,<br><em>תכיר את מי שכבר עשה את זה</em></h1>
-    <p class="lead" style="margin-top:14px">זה הדף שהכנתי בשבילך לפני השיחה. 5 דקות כאן, ואתה מגיע לשיחה עם תמונה מלאה: מי אנחנו, מה התלמידים עשו, ומה כדאי להכין.</p>
+    <p class="lead" style="margin-top:14px">זה הדף שהכנתי בשבילך לפני השיחה. 5 דקות כאן, ומגיעים לשיחה עם תמונה מלאה: מי אנחנו, מה התלמידים עשו, ומה כדאי להכין.</p>
     <div class="steps">
       <div class="d"><b>שלב 1 ✓</b>קבעת שיחה</div>
-      <div class="n"><b>שלב 2 · אתה כאן</b>מכירים לפני השיחה</div>
+      <div class="n"><b>שלב 2 · עכשיו</b>מכירים לפני השיחה</div>
       <div><b>שלב 3</b><span id="stepCall">השיחה עם הצוות</span></div>
     </div>
     <div class="when" id="whenBox" hidden>
@@ -231,11 +231,11 @@ section[id],div[id].band{scroll-margin-top:56px}
 
   <!-- WHAT HAPPENS ON THE CALL -->
   <section id="call">
-    <div class="c"><span class="eye">לפני הכל</span><h2>זו <em>לא</em> שיחת לחץ</h2><p class="lead nw">השיחה היא כדי להבין אם זה מתאים לך. לפעמים התשובה היא לא, ואז נגיד לך את זה בכנות ונכוון אותך למה שכן יעזור.</p></div>
+    <div class="c"><span class="eye">לפני הכל</span><h2>מה <em>יקרה</em> בשיחה</h2><p class="lead nw">חצי שעה שכולה עליך: איפה המצב היום, לאן רוצים להגיע, ואיך המועדון יכול לקחת אותך לשם.</p></div>
     <div class="how3">
-      <div><b>1</b><h3>נבין איפה אתה היום</h3><p>עבודה, זמן פנוי, ניסיון קודם, ומה המטרה שלך. בלי מבחנים.</p></div>
+      <div><b>1</b><h3>נכיר את המצב היום</h3><p>עבודה, זמן פנוי, ניסיון קודם והמטרות. בלי מבחנים.</p></div>
       <div><b>2</b><h3>נראה לך איך זה עובד</h3><p>השיטה, הליווי, והדרך מאפס ועד חנות שמוכרת. מה שאלת, נענה.</p></div>
-      <div><b>3</b><h3>נגיד לך בכנות אם זה מתאים</h3><p>אם כן, נבנה איתך תוכנית לפי הזמן והתקציב שלך. אם לא, נגיד.</p></div>
+      <div><b>3</b><h3>נבנה תוכנית</h3><p>אם יש התאמה, נבנה יחד תוכנית לפי הזמן והתקציב שלך.</p></div>
     </div>
   </section>
 
@@ -298,7 +298,7 @@ section[id],div[id].band{scroll-margin-top:56px}
 
   <!-- WHY IT DIDN'T WORK -->
   <section id="why">
-    <div class="c"><span class="eye">שאלה כנה</span><h2>ניסית בעבר <em>וזה לא עבד?</em></h2><p class="lead nw">זה לא כי אתה לא מתאים. ברוב המקרים זו אחת משלוש סיבות. כדאי לדעת אותן לפני השיחה, כדי שתדע מה לשאול אותנו.</p></div>
+    <div class="c"><span class="eye">שאלה כנה</span><h2>ניסית בעבר <em>וזה לא עבד?</em></h2><p class="lead nw">זה לא אומר שזה לא בשבילך. ברוב המקרים זו אחת משלוש סיבות. כדאי לדעת אותן לפני השיחה, כדי שתדע מה לשאול אותנו.</p></div>
     <div class="why3">
       <div><b>01</b><h3>לימדו אותך להעלות מוצר, לא לבחור מוצר</h3><p>הכסף נקבע ברגע שבוחרים מה למכור. על זה רוב הקורסים מדלגים.</p></div>
       <div><b>02</b><h3>לימדו אותך לפרסם, לא להרוויח</h3><p>אפשר לקבל מכירות ולהפסיד כסף. צריך לדעת לקרוא את המספרים.</p></div>
@@ -356,24 +356,19 @@ section[id],div[id].band{scroll-margin-top:56px}
   <section id="prep">
     <div class="prep">
       <span class="eye">לפני השיחה</span>
-      <h2>3 דברים שכדאי <em>להביא איתך</em></h2>
-      <p class="lead">כדי שתצא מהשיחה עם תשובה ברורה, ולא עם "צריך לחשוב על זה".</p>
-      <div class="chk">
-        <label><input type="checkbox" data-k="time"><span><b>⏱️ זמן</b>כמה שעות בשבוע אתה באמת יכול לתת. רוב התלמידים בונים את זה בערבים ובסופי שבוע, לצד עבודה מלאה.</span></label>
-        <label><input type="checkbox" data-k="budget"><span><b>💰 תקציב</b>כמה אתה יכול להשקיע בהתחלה בלי שזה יכאב. בשיחה נבנה תוכנית לפי המספר הזה, ולא להפך.</span></label>
-        <label><input type="checkbox" data-k="partner"><span><b>👥 שותף להחלטה</b>אם יש מישהו שאתה מחליט איתו, בן או בת זוג, הכי טוב שיצטרף לשיחה. זה חוסך לך להסביר הכל אחר כך.</span></label>
-        <label><input type="checkbox" data-k="quiet"><span><b>🎧 מקום שקט</b>וחצי שעה פנויה. השיחה שלך, בלי הסחות.</span></label>
-      </div>
-      <a class="btn wa" id="shareBtn" target="_blank" rel="noopener">📤 לשלוח את הדף לבן/בת הזוג</a>
-      <p class="under">כדי שגם הם יכירו לפני השיחה</p>
+      <h2>שני דברים ששווה <em>לראות לפני</em></h2>
+      <p class="lead">ככה השיחה מתמקדת בך ובתוכנית שלך, ולא בהסברים.</p>
+      <a class="btn" href="#tour" id="prepTour">🎥 סיור וידאו בתוך המועדון</a>
+      <a class="btn ghost" id="vslBtn" href="https://www.avivmalka.com/club-vsl" target="_blank" rel="noopener" style="margin-top:12px">▶️ איך עזרנו ל-700 אנשים לבנות הכנסה נוספת</a>
+      <p class="under">ואם עולה שאלה בדרך, אפשר לכתוב לנו בוואטסאפ</p>
     </div>
   </section>
 
   <!-- FAQ -->
   <section>
-    <div class="c"><span class="eye">שאלות</span><h2>מה שאתה בטח <em>שואל את עצמך</em></h2></div>
+    <div class="c"><span class="eye">שאלות</span><h2>שאלות <em>שעולות</em> לפני השיחה</h2></div>
     <div class="nw">
-      <details><summary>זו שיחת מכירה?</summary><p>זו שיחת התאמה. נבין איפה אתה ומה המטרה שלך, ונגיד לך בכנות אם המועדון מתאים לך. אם לא, נגיד לך את זה, ונכוון אותך למה שכן יעזור.</p></details>
+      <details><summary>זו שיחת מכירה?</summary><p>זו שיחת התאמה. נבין מה המצב היום ומה המטרה, ונגיד לך בכנות אם המועדון מתאים לך. אם לא, נגיד לך את זה, ונכוון אותך למה שכן יעזור.</p></details>
       <details><summary>אני עובד במשרה מלאה. זה באמת אפשרי?</summary><p>כן. מעיין ודביר בנו את העסק לצד עבודה מלאה. השיטה בנויה שלב אחרי שלב, וגם כמה שעות בשבוע מספיקות כדי להתקדם.</p></details>
       <details><summary>אין לי שום ניסיון. זה בסדר?</summary><p>רוב התלמידים התחילו מאפס. בשיחה נבין מה נקודת ההתחלה שלך, ומשם בונים.</p></details>
       <details><summary>כמה כסף צריך כדי להתחיל?</summary><p>מעבר לתוכנית צריך תקציב התחלתי לפרסום ולמוצרים, כמו בכל עסק אמיתי. בשיחה נעבור על זה יחד לפי המצב שלך, ונבנה תוכנית שמתחילה בקטן ובזהירות.</p></details>
@@ -397,10 +392,10 @@ section[id],div[id].band{scroll-margin-top:56px}
 
 <script>
 (function(){
-  /* personalization: ?n=<first name>&t=<meeting ISO or epoch ms>&r=<rep>&src=<message id> */
+  /* personalization: ?n=<first name>&t=<meeting ISO or epoch ms>&src=<message id> */
   var P = new URLSearchParams(location.search), $ = function(id){ return document.getElementById(id); };
   var clean = function(s, n){ return (s || '').replace(/[<>"]/g, '').trim().slice(0, n); };
-  var name = clean(P.get('n'), 30), rep = clean(P.get('r'), 40), tRaw = P.get('t'), src = clean(P.get('src'), 30) || 'direct';
+  var name = clean(P.get('n'), 30), tRaw = P.get('t'), src = clean(P.get('src'), 30) || 'direct';
   var when = null;
   if (tRaw){ var d = /^\d{10,13}$/.test(tRaw) ? new Date(+tRaw < 1e12 ? +tRaw * 1000 : +tRaw) : new Date(tRaw); if (!isNaN(d)) when = d; }
   var DAYS = ['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
@@ -416,7 +411,7 @@ section[id],div[id].band{scroll-margin-top:56px}
   if (name) $('hName').textContent = name + ', ';
   if (when){
     var r = rel(when);
-    $('barTxt').textContent = 'השיחה שלך ' + r + (rep ? ' עם ' + rep : '');
+    $('barTxt').textContent = 'השיחה שלך ' + r;
     $('okTxt').textContent = 'השיחה שלך נקבעה ל' + r.replace(/^ב/, '');
     $('stepCall').textContent = 'השיחה · ' + r;
     $('wWhen').textContent = r;
@@ -425,23 +420,16 @@ section[id],div[id].band{scroll-margin-top:56px}
     $('calBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('שיחת התאמה · מועדון האיקומרס של אביב מלכה') + '&dates=' + f(when) + '/' + f(end) + '&details=' + encodeURIComponent('לפני השיחה: ' + location.href.split('#')[0]);
     $('whenBox').hidden = false;
   }
-  if (rep) $('wRep').textContent = rep;
 
   /* WhatsApp: questions go to the team; share sends this page to a partner */
   var WA = 'https://wa.me/972539415600?text=', page = location.origin + location.pathname;
   var q = encodeURIComponent('היי, קבעתי שיחת התאמה' + (when ? ' ל' + rel(when).replace(/^ב/, '') : '') + ' ויש לי שאלה לפני:');
   $('waBtn').href = $('waSticky').href = WA + q;
-  $('shareBtn').href = 'https://wa.me/?text=' + encodeURIComponent('קבעתי שיחה עם הצוות של אביב מלכה על המועדון. תסתכל/י על זה לפני, ובוא/י נעשה את השיחה ביחד: ' + page + (tRaw ? '?t=' + encodeURIComponent(tRaw) : ''));
-
-  /* prep checklist is remembered on this device */
-  [].forEach.call(document.querySelectorAll('.chk input'), function(c){
-    var k = 'meet_' + c.getAttribute('data-k'); try { c.checked = localStorage.getItem(k) === '1'; } catch(e){}
-    c.onchange = function(){ try { localStorage.setItem(k, c.checked ? '1' : '0'); } catch(e){} track('check_' + c.getAttribute('data-k')); };
-  });
 
   /* light tracking: Meta pixel custom events (page, section seen, video played) */
   function track(ev){ try { window.fbq && fbq('trackCustom', 'Meet', {ev: ev, src: src}); } catch(e){} }
   track('view');
+  $('vslBtn').onclick = function(){ track('vsl'); }; $('prepTour').onclick = function(){ track('prep_tour'); };
   if ('IntersectionObserver' in window){
     var seen = {}, io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting && !seen[e.target.id]){ seen[e.target.id] = 1; track('see_' + e.target.id); } }); }, {threshold: .35});
     ['call','maayan','students','9days','why','tour','prep'].forEach(function(id){ var el = $(id); if (el) io.observe(el); });
