@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>אביב מלכה · לפני השיחה שלך</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="לפני השיחה שלך · מועדון האיקומרס של אביב מלכה">
+<meta property="og:image" content="https://avivmalka123.github.io/aw/img/maayan-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2731672797072992');fbq('track','PageView');</script>
+<style>
+:root{--bg:#FAF8F3;--bg2:#F3EFE6;--card:#fff;--line:#E8E3D8;--ink:#121318;--ink2:#2a2c35;--mute:#5F6170;--gold:#F2B705;--gold2:#E08A00;--soft:#FFF6DA;--ok:#16A34A;--okbg:#EEF9F1;--wa:#1FA855;--night:#14161D}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Heebo',Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;direction:rtl;text-align:right}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.w{max-width:980px;margin:0 auto;padding:0 18px}
+.nw{max-width:720px;margin:0 auto}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:900;line-height:1.14}
+h1{font-size:clamp(32px,7.4vw,58px)}
+h2{font-size:clamp(27px,5.8vw,42px);margin:0 0 14px}
+h3{font-size:21px;line-height:1.3}
+em{font-style:normal;background:linear-gradient(180deg,transparent 58%,#FFE07A 58%);padding:0 3px}
+.eye{display:inline-block;color:var(--gold2);font-weight:800;font-size:13.5px;letter-spacing:.14em;margin:0 0 8px}
+.lead{color:var(--mute);font-size:clamp(17px,4vw,20px);margin:0 0 20px;text-wrap:balance}
+section{padding:64px 0 0}
+.c{text-align:center}
+/* top bar */
+.bar{position:sticky;top:0;z-index:50;background:var(--night);color:#fff;font-size:14.5px;font-weight:700;text-align:center;padding:9px 12px calc(9px);display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.bar b{color:var(--gold)}
+.clock{font-variant-numeric:tabular-nums;background:#2a2d38;border-radius:8px;padding:2px 9px;color:#FFD84D;font-weight:900;letter-spacing:.04em}
+/* buttons */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:560px;margin:0 auto;border:0;border-radius:18px;padding:20px 22px;font-size:clamp(18px,4.6vw,21px);font-weight:900;color:#1a1205;text-decoration:none;cursor:pointer;
+background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shadow:0 16px 34px -12px rgba(224,138,0,.65);animation:glow 2.6s ease-in-out infinite;text-align:center}
+.btn.wa{background:linear-gradient(180deg,#3BDC7A,var(--wa));color:#fff;box-shadow:0 16px 34px -12px rgba(31,168,85,.6)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--line);box-shadow:none;animation:none}
+@keyframes glow{0%,100%{box-shadow:0 16px 34px -12px rgba(224,138,0,.6)}50%{box-shadow:0 16px 44px -8px rgba(224,138,0,.9)}}
+.under{color:var(--mute);font-size:14.5px;text-align:center;margin:10px 0 0}
+/* hero */
+.hero{padding:34px 0 0;text-align:center}
+.ok{display:inline-flex;align-items:center;gap:10px;background:var(--okbg);color:#14532d;border:1px solid #BFE8CB;border-radius:999px;padding:8px 16px;font-weight:800;font-size:15.5px;margin:0 0 18px}
+.ok i{width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:620px;margin:22px auto 26px}
+.steps div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 8px;font-size:13.5px;font-weight:800;color:var(--mute);line-height:1.3}
+.steps div b{display:block;font-size:12px;letter-spacing:.1em;margin:0 0 3px}
+.steps .d{color:var(--ok)}.steps .n{border-color:var(--gold);background:var(--soft);color:var(--ink)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 10px;text-align:center}
+.stat b{display:block;font-size:clamp(22px,5vw,30px);font-weight:900;font-variant-numeric:tabular-nums;line-height:1.1}
+.stat small{color:var(--mute);font-size:13.5px;font-weight:600}
+/* feature (Maayan) */
+.feat{display:grid;grid-template-columns:330px 1fr;gap:26px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 30px 70px -50px rgba(0,0,0,.45)}
+.vbox{position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:9/16;max-width:100%}
+.vbox video{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;border:0;padding:0;background:transparent;cursor:pointer}
+.play img{width:100%;height:100%;object-fit:cover}
+.play:after{content:"";position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(242,183,5,.96) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231a1205'/%3E%3C/svg%3E") center/34px no-repeat;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.play .tag{position:absolute;right:12px;top:12px;background:rgba(0,0,0,.65);color:#fff;font-weight:800;font-size:13px;border-radius:999px;padding:4px 11px;z-index:1}
+.who{display:flex;align-items:center;gap:10px;margin:0 0 6px;flex-wrap:wrap}
+.who b{font-size:25px;font-weight:900}
+.chip{background:var(--okbg);color:var(--ok);border-radius:10px;padding:3px 10px;font-weight:800;font-size:14.5px}
+.chip.g{background:var(--soft);color:#7A5300}
+.meta{color:var(--mute);font-size:15px;margin:0 0 14px}
+.q{position:relative;margin:0 0 12px;padding:12px 16px;background:var(--bg);border-right:4px solid var(--gold);border-radius:12px;font-size:17px;color:var(--ink2)}
+.shot{border-radius:16px;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 0}
+/* dark band */
+.band{background:var(--night);color:#fff;border-radius:30px;padding:46px 24px;margin:64px 0 0;text-align:center}
+.band h2{color:#fff}.band .lead{color:#B9BCC8}
+.band em{background:none;color:var(--gold)}
+.lw{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 0;text-align:right}
+.lw div{background:#1E212B;border:1px solid #2E3240;border-radius:18px;padding:18px}
+.lw b{display:block;font-size:18px;margin:0 0 4px;color:#fff}.lw p{margin:0;color:#B9BCC8;font-size:15.5px}
+/* stories */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px;margin:0 0 16px}
+.story.rev .txt{order:2}
+.story .txt p{margin:0 0 12px;font-size:17px;color:var(--ink2)}
+.story .num{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 14px}
+.story .num span{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px;color:var(--mute)}
+.story .num b{display:block;color:var(--ink);font-size:20px;font-weight:900}
+.story img{max-height:560px;margin:0 auto;object-fit:contain}
+/* wall */
+.wall{columns:3 240px;column-gap:12px}
+.wall img{width:100%;margin:0 0 12px;break-inside:avoid;border-radius:16px;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+/* video grid */
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0}
+.vc .play{position:relative;display:block;width:100%;aspect-ratio:16/10}
+.vc .play:after{width:56px;height:56px;margin:-28px 0 0 -28px;background-size:26px}
+.vc .c2{padding:12px 14px 14px}.vc b{font-size:17px}.vc small{display:block;color:var(--mute);font-size:14px}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.rv div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.rv .st{color:var(--gold2);letter-spacing:2px;font-size:15px}
+.rv p{margin:6px 0 10px;font-size:16px;color:var(--ink2)}
+.rv b{font-size:15px}.rv small{color:var(--mute)}
+/* compare */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;font-size:15.5px}
+.cmp th,.cmp td{padding:13px 12px;border-bottom:1px solid var(--line);text-align:center}
+.cmp th{background:var(--bg2);font-weight:900}.cmp td:first-child,.cmp th:first-child{text-align:right;font-weight:700}
+.cmp .us{background:var(--soft);font-weight:800}
+.cmp tr:last-child td{border-bottom:0}
+.y{color:var(--ok);font-weight:900}.x{color:#B42318;font-weight:900}
+.tw{overflow-x:auto}
+/* aviv */
+.me{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px}
+.me img{border-radius:18px;cursor:zoom-in}
+.me p{margin:0 0 12px;font-size:17.5px;color:var(--ink2)}
+.sig{font-weight:900;font-size:22px;color:var(--gold2);margin:0}
+/* get */
+.get{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.get div{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.get i{flex:none;width:34px;height:34px;border-radius:10px;background:var(--soft);font-style:normal;display:flex;align-items:center;justify-content:center;font-size:18px}
+.get b{display:block;font-size:16.5px}.get small{color:var(--mute);font-size:14.5px}
+.gift{margin:12px 0 0;background:linear-gradient(160deg,#FFF6DA,#FFFDF5);border:1px solid #F5D77A;border-radius:20px;padding:18px 20px;display:flex;gap:14px;align-items:center}
+.gift .ic{font-size:34px}.gift b{font-size:18px}.gift p{margin:2px 0 0;color:#5a4a20;font-size:15.5px}
+/* offer */
+.offer{background:#fff;border:2px solid #F5D77A;border-radius:30px;padding:32px 22px;text-align:center;box-shadow:0 40px 80px -50px rgba(224,138,0,.7)}
+.big{font-size:clamp(70px,18vw,120px);font-weight:900;line-height:.95;background:linear-gradient(180deg,#FFC21A,#E08A00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cd{display:flex;gap:8px;justify-content:center;margin:16px 0 20px;direction:ltr}
+.cd div{background:var(--night);color:#FFD84D;border-radius:14px;min-width:76px;padding:10px 8px;font-variant-numeric:tabular-nums}
+.cd b{display:block;font-size:32px;font-weight:900;line-height:1}.cd small{color:#B9BCC8;font-size:12px;font-weight:700}
+.or{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:14px;max-width:560px;margin:14px auto}
+.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+.qz{max-width:620px;margin:6px auto 0;text-align:right;scroll-margin-top:60px}
+.qh{display:flex;align-items:center;gap:12px;margin:0 0 10px}
+.qp{flex:1;height:8px;border-radius:8px;background:#F1E6C4;overflow:hidden}.qp i{display:block;height:100%;background:linear-gradient(90deg,var(--gold2),var(--gold));transition:width .3s}
+.qc{font-weight:900;font-size:15px;font-variant-numeric:tabular-nums}
+.qnote{color:var(--mute);font-size:14.5px;margin:0 0 14px;text-align:center}
+.qt{font-size:clamp(21px,5vw,26px);font-weight:900;margin:0 0 14px;line-height:1.3}
+.qo{display:block;width:100%;text-align:right;background:#FBFAF6;border:2px solid var(--line);color:var(--ink);border-radius:14px;padding:16px 17px;margin:0 0 9px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit;transition:border-color .15s,background .15s}
+.qo:hover,.qo.sel{border-color:var(--gold2);background:#FFFBEA}
+.qb{display:block;margin:10px auto 0;background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;font-size:15px;font-family:inherit}
+.qdone{text-align:center;padding:10px 0}.qdone p{color:var(--mute);margin:8px 0 16px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:640px;margin:4px auto 18px;text-align:right}
+.how div{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:15px;font-weight:700;color:var(--ink2);line-height:1.35}
+.how b{display:flex;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#1a1205;align-items:center;justify-content:center;font-weight:900;margin:0 0 6px}
+.qm{position:fixed;inset:0;z-index:90;background:rgba(14,15,20,.72);display:none;align-items:center;justify-content:center;padding:16px}
+.qm.on{display:flex}
+.qmi{position:relative;width:100%;max-width:560px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;background:#fff;border-radius:24px;padding:26px 20px 22px;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);animation:qmUp .28s ease-out}
+@keyframes qmUp{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+.qx{position:absolute;top:12px;left:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--bg2);font-size:22px;cursor:pointer;color:var(--ink)}
+.qlab{color:var(--gold2);font-weight:800;font-size:14px;letter-spacing:.06em;margin:0 0 4px;text-align:center}
+.qmt{font-weight:900;font-size:19px;text-align:center;margin:0 0 16px;color:var(--ink)}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 18px;margin:0 0 10px}
+summary{cursor:pointer;list-style:none;padding:17px 0;font-weight:800;font-size:17px;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--gold2);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:0 0 16px;color:var(--mute);font-size:16.5px}
+.ps{font-size:18px;color:var(--ink2);max-width:640px;margin:22px auto 0;text-align:center}
+.foot{color:#8a8c98;font-size:12.5px;text-align:center;padding:50px 18px 120px}
+/* sticky + lightbox */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(250,248,243,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+.sticky.on{transform:none}
+.sticky .btn{padding:15px;font-size:17.5px;animation:none}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,14,.93);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}.lb img{max-height:92vh;border-radius:12px}
+.lb .v{width:min(960px,96vw);aspect-ratio:16/9}.lb .v.tall{width:min(420px,92vw);aspect-ratio:9/16;max-height:90vh}
+.lb iframe,.lb video{width:100%;height:100%;border:0;border-radius:12px;background:#000}
+.lb .x{position:absolute;top:14px;left:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:24px;cursor:pointer}
+.small{color:#8a8c98;font-size:12.5px;margin:10px 0 0}
+@media (max-width:760px){
+  .how{grid-template-columns:1fr}
+  .bar{font-size:13px;gap:8px;flex-wrap:nowrap}.bar .hm{display:none}
+  .feat,.story,.me{grid-template-columns:1fr}.story.rev .txt{order:0}
+  .feat .vbox{max-width:340px;margin:0 auto}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .lw,.get,.rv,.two{grid-template-columns:1fr}
+  .me img{max-width:320px;margin:0 auto}
+}
+
+/* meet additions */
+.bar{font-size:15px}
+.when{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:stretch;max-width:640px;margin:0 auto 18px;text-align:right}
+.when>div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.when small{display:block;color:var(--mute);font-size:13px;font-weight:700}.when b{font-size:18px}
+.when .btn{max-width:none;padding:12px 16px;font-size:16px;border-radius:16px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0 0}
+.toc a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14.5px;font-weight:700;text-decoration:none;color:var(--ink2)}
+.toc a:hover{border-color:var(--gold2)}
+section[id],div[id].band{scroll-margin-top:56px}
+.how3,.why3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.how3 div,.why3 div{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px}
+.how3 b{display:flex;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1205;align-items:center;justify-content:center;font-weight:900;margin:0 0 10px}
+.why3 b{display:block;color:var(--gold2);font-weight:900;font-size:22px;margin:0 0 6px}
+.how3 h3,.why3 h3{margin:0 0 6px}.how3 p,.why3 p{margin:0;color:var(--mute);font-size:16px}
+.why3 small{display:block;margin-top:6px;color:var(--ink2);font-weight:700}
+.d9{position:relative;display:block;max-width:560px;margin:22px auto 0;border-radius:20px;overflow:hidden;text-decoration:none}
+.d9 img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.85}
+.d9 span{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:var(--gold);color:#1a1205;font-weight:900;border-radius:999px;padding:10px 20px;white-space:nowrap}
+.tourbox{position:relative;max-width:760px;margin:0 auto;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#000}
+.tourbox .play img{width:100%;height:100%;object-fit:cover}
+.prep{background:#fff;border:2px solid #F5D77A;border-radius:30px;padding:30px 22px;text-align:center;box-shadow:0 40px 80px -50px rgba(224,138,0,.7)}
+.chk{display:grid;gap:10px;max-width:640px;margin:0 auto 20px;text-align:right}
+.chk label{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;font-size:16px;color:var(--ink2)}
+.chk input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--ok);flex:none}
+.chk b{display:block;font-size:17px;color:var(--ink)}
+.chk label:has(input:checked){background:var(--okbg);border-color:#BFE8CB}
+@media (max-width:760px){.when{grid-template-columns:1fr 1fr}.when .btn{grid-column:1/-1}.how3,.why3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="bar">📅 <span id="barTxt">השיחה שלך עם הצוות של אביב נקבעה</span></div>
+
+<div class="w">
+  <!-- HERO -->
+  <header class="hero">
+    <span class="ok"><i>✓</i> <span id="okTxt">השיחה שלך נקבעה</span></span>
+    <h1><span id="hName"></span>עד השיחה,<br><em>תכיר את מי שכבר עשה את זה</em></h1>
+    <p class="lead" style="margin-top:14px">זה הדף שהכנתי בשבילך לפני השיחה. 5 דקות כאן, ואתה מגיע לשיחה עם תמונה מלאה: מי אנחנו, מה התלמידים עשו, ומה כדאי להכין.</p>
+    <div class="steps">
+      <div class="d"><b>שלב 1 ✓</b>קבעת שיחה</div>
+      <div class="n"><b>שלב 2 · אתה כאן</b>מכירים לפני השיחה</div>
+      <div><b>שלב 3</b><span id="stepCall">השיחה עם הצוות</span></div>
+    </div>
+    <div class="when" id="whenBox" hidden>
+      <div><small>מתי</small><b id="wWhen"></b></div>
+      <div><small>עם מי</small><b id="wRep">הצוות של אביב</b></div>
+      <a class="btn ghost" id="calBtn" target="_blank" rel="noopener">📅 להוסיף ליומן</a>
+    </div>
+    <nav class="toc">
+      <a href="#call">מה יקרה בשיחה</a><a href="#maayan">הסיפור של מעיין</a><a href="#students">תלמידים מספרים</a><a href="#9days">9 ימים מול המצלמה</a><a href="#why">למה זה לא עבד לך</a><a href="#tour">מה יש בפנים</a><a href="#prep">מה להכין</a>
+    </nav>
+  </header>
+
+  <!-- WHAT HAPPENS ON THE CALL -->
+  <section id="call">
+    <div class="c"><span class="eye">לפני הכל</span><h2>זו <em>לא</em> שיחת לחץ</h2><p class="lead nw">השיחה היא כדי להבין אם זה מתאים לך. לפעמים התשובה היא לא, ואז נגיד לך את זה בכנות ונכוון אותך למה שכן יעזור.</p></div>
+    <div class="how3">
+      <div><b>1</b><h3>נבין איפה אתה היום</h3><p>עבודה, זמן פנוי, ניסיון קודם, ומה המטרה שלך. בלי מבחנים.</p></div>
+      <div><b>2</b><h3>נראה לך איך זה עובד</h3><p>השיטה, הליווי, והדרך מאפס ועד חנות שמוכרת. מה שאלת, נענה.</p></div>
+      <div><b>3</b><h3>נגיד לך בכנות אם זה מתאים</h3><p>אם כן, נבנה איתך תוכנית לפי הזמן והתקציב שלך. אם לא, נגיד.</p></div>
+    </div>
+  </section>
+
+  <!-- FEATURED: Maayan -->
+  <section id="maayan">
+    <div class="c"><span class="eye">אנשים כמוך · הסיפור של מעיין</span><h2>"הייתי מאוד סקפטי. <em>זה שינה לי את החיים</em>"</h2><p class="lead">שכיר, בן 42, נשוי ואבא לארבעה. הקשיבו לו 4 דקות, במילים שלו, מהאוטו בדרך לעבודה.</p></div>
+    <div class="feat">
+      <div class="vbox" id="maayanBox"><button class="play" data-local="https://avivmalka123.github.io/aw/vid/maayan.mp4" data-v="maayan" aria-label="צפייה בסרטון של מעיין"><span class="tag">▶ 4:24</span><img src="https://avivmalka123.github.io/aw/img/maayan-poster.jpg" alt="מעיין מספר על התהליך"></button></div>
+      <div>
+        <div class="who"><b>מעיין</b><span class="chip">832 הזמנות</span><span class="chip g">8 חודשים</span></div>
+        <p class="meta">התחיל בדצמבר 2025 · עובד במשרה מלאה במקביל</p>
+        <p class="q">"חיפשתי איך להכניס עוד כסף למשפחה. ראיתי מלא קורסים ב־12 עד 15 אלף שקל, ואמרתי שאין לי את הכסף ואת הזמן."</p>
+        <p class="q">"אחרי שבעה־שמונה חודשים יש לי הכנסה נוספת של כמעט 10 אלף שקל נטו, בצד."</p>
+        <p class="q">"צוות תותחים. כל אחד מהם מנטור בפני עצמו, שמלווה אותך ובונה אותך להצלחה. אם אני הצלחתי, גם אתם יכולים."</p>
+        <img class="shot" src="https://avivmalka123.github.io/aw/img/maayan-graph.jpg" alt="832 הזמנות ו־135,813 ש״ח מכירות בין דצמבר 2025 לספטמבר 2026" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO TESTIMONIALS -->
+  <section id="students">
+    <div class="c"><span class="eye">בווידאו</span><h2>תשמע את זה <em>מהם</em>, לא ממני</h2><p class="lead nw">שכירים, מורה, לוחם בסיירת. אף אחד מהם לא התחיל עם ניסיון או עם הרבה זמן פנוי.</p></div>
+    <div class="vg">
+      <div class="vc"><button class="play" data-w="5mntv13f3k" data-v="nivin" aria-label="ניבין"><img src="https://avivmalka123.github.io/club/img/poster-niven.jpg" alt="ניבין" loading="lazy"></button><div class="c2"><b>ניבין · מורה</b><small>27,000 ש״ח ב־3 החודשים הראשונים · 6:27</small></div></div>
+      <div class="vc"><button class="play" data-local="https://stream.mux.com/6pPocAQRGTRudaf01kD6QvBnqBHXH3bst4qaRRWro53s/medium.mp4" data-v="gandi" data-tall aria-label="גנדי"><img src="https://image.mux.com/6pPocAQRGTRudaf01kD6QvBnqBHXH3bst4qaRRWro53s/thumbnail.jpg?width=540&time=4" alt="גנדי" loading="lazy"></button><div class="c2"><b>גנדי מספר</b><small>22,185 ש״ח ב־26 ימים · 1:46</small></div></div>
+      <div class="vc"><button class="play" data-w="9jwg71zrya" data-v="roi" aria-label="רואי"><img src="https://avivmalka123.github.io/club/img/poster-roi.jpg" alt="רואי" loading="lazy"></button><div class="c2"><b>רואי</b><small>118,000 ש״ח בחצי שנה · 10:28</small></div></div>
+      <div class="vc"><button class="play" data-w="4vf0nnjrq6" data-v="home" data-tall aria-label="תלמיד מספר"><img src="https://avivmalka123.github.io/club/img/poster-1.jpg" alt="תלמיד מספר" loading="lazy"></button><div class="c2"><b>תלמידים מספרים</b><small>"עשיתי את זה מהבית" · 2:14</small></div></div>
+      <div class="vc"><button class="play" data-w="uso5vl68e1" data-v="earlier" aria-label="תלמיד מספר"><img src="https://avivmalka123.github.io/club/img/poster-2.jpg" alt="תלמיד מספר" loading="lazy"></button><div class="c2"><b>תלמידים מספרים</b><small>"הלוואי שהייתי מתחיל קודם" · 3:59</small></div></div>
+      <div class="vc"><button class="play" data-local="https://avivmalka123.github.io/aw/vid/dina.mp4" data-v="dina" data-tall aria-label="דינה"><img src="https://avivmalka123.github.io/aw/img/dina-poster.jpg" alt="דינה" loading="lazy"></button><div class="c2"><b>דינה</b><small>"עלה לי הדופק" · 0:10</small></div></div>
+    </div>
+
+    <div class="story" style="margin-top:22px">
+      <div class="txt">
+        <div class="who"><b>דביר ביטון</b><span class="chip">3 חודשים בתוכנית</span></div>
+        <p>"גם אני בהתחלה תירצתי לעצמי שאין זמן (לוחם סיירת, הרבה בחול 😅). אבל ברגע שפועלים נכון, בצורה מסודרת ועקבית, כפי מה שאביב מסביר, זה לגמרי אפשרי 🚀"</p>
+        <div class="num"><span><b>₪22,947</b>הכנסה ב־23 ימים</span><span><b>₪4,300</b>הוצאה על שיווק</span></div>
+      </div>
+      <img class="shot" src="https://avivmalka123.github.io/aw/img/dvir.jpg" alt="ההודעה של דביר בקבוצה" loading="lazy">
+    </div>
+    <div class="story rev">
+      <div class="txt">
+        <div class="who"><b>רון</b><span class="chip g">ההזמנה הראשונה</span></div>
+        <p>"היי אחי! רציתי לשתף אותך בהזמנה הראשונה שנכנסה מאז שהתחלתי את הליווי עם אביב 🔥 מתרגש כמו ילד קטן חחח, כיף לראות דברים מתחילים לזוז 🙏"</p>
+        <p style="color:var(--mute);font-size:15.5px">ככה מתחיל כל אחד מהסיפורים בדף הזה: בהתראה אחת.</p>
+      </div>
+      <img class="shot" src="https://avivmalka123.github.io/aw/img/ron.jpg" alt="ההזמנה הראשונה של רון" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 9 DAYS -->
+  <div class="band" id="9days">
+    <span class="eye" style="color:var(--gold)">שקיפות מלאה</span>
+    <h2>חנות ריקה. 9 ימי עבודה. <em>מול המצלמה.</em></h2>
+    <p class="lead nw">פתחתי מותג חדש מאפס ותיעדתי כל יום: את החנות, את המודעות ואת המספרים האמיתיים. לא רק את הימים הטובים. כל סרטון כמה דקות, והבא נפתח לבד.</p>
+    <a class="d9" href="https://avivmalka123.github.io/skira/?src=meet" target="_blank" rel="noopener" data-v="9days">
+      <img src="https://avivmalka123.github.io/skira/img/day1.jpg" alt="יום 1: חנות ריקה" loading="lazy">
+      <span>▶ להתחיל מיום 1</span>
+    </a>
+  </div>
+
+  <!-- WHY IT DIDN'T WORK -->
+  <section id="why">
+    <div class="c"><span class="eye">שאלה כנה</span><h2>ניסית בעבר <em>וזה לא עבד?</em></h2><p class="lead nw">זה לא כי אתה לא מתאים. ברוב המקרים זו אחת משלוש סיבות. כדאי לדעת אותן לפני השיחה, כדי שתדע מה לשאול אותנו.</p></div>
+    <div class="why3">
+      <div><b>01</b><h3>לימדו אותך להעלות מוצר, לא לבחור מוצר</h3><p>הכסף נקבע ברגע שבוחרים מה למכור. על זה רוב הקורסים מדלגים.</p></div>
+      <div><b>02</b><h3>לימדו אותך לפרסם, לא להרוויח</h3><p>אפשר לקבל מכירות ולהפסיד כסף. צריך לדעת לקרוא את המספרים.</p></div>
+      <div><b>03</b><h3>מכרו לך קורס, ואז השאירו אותך לבד</h3><p>"היו עונים בקושי פעם ביום, אין קבוצה, אין מועדון. פשוט להתמודד כמעט לבד." <small>חני, על הקורס הקודם שלה</small></p></div>
+    </div>
+    <div class="tw" style="margin-top:18px"><table class="cmp">
+      <tr><th></th><th>לבד</th><th>עוד קורס</th><th class="us">המועדון</th></tr>
+      <tr><td>שיטה שלב אחרי שלב</td><td class="x">✕</td><td class="y">✓</td><td class="us y">✓</td></tr>
+      <tr><td>מנטור אנושי שמכיר אותך</td><td class="x">✕</td><td class="x">✕</td><td class="us y">✓ חצי שנה</td></tr>
+      <tr><td>תשובה בשתיים בלילה</td><td class="x">✕</td><td class="x">✕</td><td class="us y">✓ מנטור AI</td></tr>
+      <tr><td>קהילה שכבר בדרך</td><td class="x">✕</td><td>לפעמים</td><td class="us y">✓ 650+</td></tr>
+      <tr><td>מה שעובד החודש, לא לפני שנתיים</td><td class="x">✕</td><td class="x">✕</td><td class="us y">✓ 4–8 לייבים</td></tr>
+    </table></div>
+  </section>
+
+  <!-- TOUR -->
+  <section id="tour">
+    <div class="c"><span class="eye">מה יש בפנים</span><h2>סיור מלא <em>בתוך המועדון</em></h2><p class="lead nw">המפגשים החיים, סוכני ה־AI, הקהילה והמסלול צעד אחר צעד. 17 דקות, אפשר גם ברקע.</p></div>
+    <div class="tourbox"><button class="play" data-w="hh3hr7vomq" data-v="tour" aria-label="סיור במועדון"><span class="tag">▶ 17 דק׳</span><img src="https://avivmalka123.github.io/aw/img/club-tour.jpg" alt="סיור בתוך המועדון" loading="lazy"></button></div>
+    <div class="get" style="margin-top:16px">
+      <div><i>🎓</i><span><b>הכשרה מעשית</b><small>מוצר, אתר עם AI ויסודות השיווק. בלי חפירות.</small></span></div>
+      <div><i>🤝</i><span><b>ליווי אישי ממני ומצוות המנטורים</b><small>מענה מהיר בימים א׳ עד ה׳, לאורך חצי שנה.</small></span></div>
+      <div><i>🤖</i><span><b>מנטור AI אישי 24/7</b><small>מכיר את השיטה ואת 15 השנים שלי בתחום.</small></span></div>
+      <div><i>📡</i><span><b>4 עד 8 לייבים בחודש</b><small>מה עובד עכשיו בשוק, בזמן אמת.</small></span></div>
+    </div>
+  </section>
+
+  <!-- WALL -->
+  <section>
+    <div class="c"><span class="eye">קיר התוצאות</span><h2>כל יום נכנסות לי <em>הודעות כאלה</em></h2><p class="lead">צילומי מסך אמיתיים. טשטשתי רק מספרי טלפון ושמות של חנויות.</p></div>
+    <div class="wall">
+      <img src="https://avivmalka123.github.io/aw/img/yahav.jpg" alt="נתוני החנות של יהב" loading="lazy">
+      <img src="https://avivmalka123.github.io/aw/img/hani.jpg" alt="חני: עזבתי קורס אחר כי לא היה מענה" loading="lazy">
+      <img src="https://avivmalka123.github.io/club/img/sales-22k.jpg" alt="צילום מסך של תלמיד" loading="lazy">
+      <img src="https://avivmalka123.github.io/club/img/chat-daniel.jpg" alt="צילום מסך של תלמיד" loading="lazy">
+      <img src="https://avivmalka123.github.io/club/img/orders-1.jpg" alt="צילום מסך של תלמיד" loading="lazy">
+      <img src="https://avivmalka123.github.io/club/img/chat-raviv.jpg" alt="צילום מסך של תלמיד" loading="lazy">
+    </div>
+  </section>
+
+  <!-- AVIV -->
+  <section>
+    <div class="me">
+      <img src="https://avivmalka123.github.io/club/img/aviv-19m.jpg" alt="אביב מלכה" loading="lazy">
+      <div>
+        <span class="eye">מי אני</span>
+        <p><b>אביב מלכה. ‎$19M במכירות</b> בחנויות ובמותגים שבניתי, 15 שנה בתחום, ומעל 650 יזמים בקהילה שלי.</p>
+        <p>אני לא אבטיח לך הבטחות ריקות על הצלחה מהירה. בשיחה נבדוק יחד אם זה נכון לך עכשיו, ואם כן, איך מתחילים נכון.</p>
+        <p class="sig">אביב</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREP -->
+  <section id="prep">
+    <div class="prep">
+      <span class="eye">לפני השיחה</span>
+      <h2>3 דברים שכדאי <em>להביא איתך</em></h2>
+      <p class="lead">כדי שתצא מהשיחה עם תשובה ברורה, ולא עם "צריך לחשוב על זה".</p>
+      <div class="chk">
+        <label><input type="checkbox" data-k="time"><span><b>⏱️ זמן</b>כמה שעות בשבוע אתה באמת יכול לתת. רוב התלמידים בונים את זה בערבים ובסופי שבוע, לצד עבודה מלאה.</span></label>
+        <label><input type="checkbox" data-k="budget"><span><b>💰 תקציב</b>כמה אתה יכול להשקיע בהתחלה בלי שזה יכאב. בשיחה נבנה תוכנית לפי המספר הזה, ולא להפך.</span></label>
+        <label><input type="checkbox" data-k="partner"><span><b>👥 שותף להחלטה</b>אם יש מישהו שאתה מחליט איתו, בן או בת זוג, הכי טוב שיצטרף לשיחה. זה חוסך לך להסביר הכל אחר כך.</span></label>
+        <label><input type="checkbox" data-k="quiet"><span><b>🎧 מקום שקט</b>וחצי שעה פנויה. השיחה שלך, בלי הסחות.</span></label>
+      </div>
+      <a class="btn wa" id="shareBtn" target="_blank" rel="noopener">📤 לשלוח את הדף לבן/בת הזוג</a>
+      <p class="under">כדי שגם הם יכירו לפני השיחה</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="c"><span class="eye">שאלות</span><h2>מה שאתה בטח <em>שואל את עצמך</em></h2></div>
+    <div class="nw">
+      <details><summary>זו שיחת מכירה?</summary><p>זו שיחת התאמה. נבין איפה אתה ומה המטרה שלך, ונגיד לך בכנות אם המועדון מתאים לך. אם לא, נגיד לך את זה, ונכוון אותך למה שכן יעזור.</p></details>
+      <details><summary>אני עובד במשרה מלאה. זה באמת אפשרי?</summary><p>כן. מעיין ודביר בנו את העסק לצד עבודה מלאה. השיטה בנויה שלב אחרי שלב, וגם כמה שעות בשבוע מספיקות כדי להתקדם.</p></details>
+      <details><summary>אין לי שום ניסיון. זה בסדר?</summary><p>רוב התלמידים התחילו מאפס. בשיחה נבין מה נקודת ההתחלה שלך, ומשם בונים.</p></details>
+      <details><summary>כמה כסף צריך כדי להתחיל?</summary><p>מעבר לתוכנית צריך תקציב התחלתי לפרסום ולמוצרים, כמו בכל עסק אמיתי. בשיחה נעבור על זה יחד לפי המצב שלך, ונבנה תוכנית שמתחילה בקטן ובזהירות.</p></details>
+      <details><summary>אפשר להביא את בן או בת הזוג?</summary><p>בשמחה, וזה אפילו מומלץ. החלטות טובות מתקבלות ביחד, וככה כולם שומעים את אותו הדבר.</p></details>
+      <details><summary>צריך להזיז את השיחה. מה עושים?</summary><p>שולחים לנו הודעה בוואטסאפ (הכפתור למטה) ונתאם מועד אחר. בלי בעיה.</p></details>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="c">
+    <h2>נתראה <em id="fWhen">בשיחה</em> 💪</h2>
+    <p class="lead nw">ואם עלתה לך שאלה לפני, אנחנו כאן.</p>
+    <a class="btn wa" id="waBtn" target="_blank" rel="noopener">💬 יש לי שאלה לפני השיחה</a>
+    <p class="small">הסיפורים וצילומי המסך הם של תלמידים אמיתיים, ופורסמו באישורם. התוצאות משתנות מאדם לאדם ואינן הבטחה להכנסה.</p>
+  </section>
+</div>
+<p class="foot">© אביב מלכה · מועדון האיקומרס</p>
+
+<div class="sticky" id="sticky"><a class="btn wa" id="waSticky" target="_blank" rel="noopener">💬 יש לי שאלה לפני השיחה</a></div>
+<div class="lb" id="lb"><button class="x" aria-label="סגירה">×</button><div id="lbIn"></div></div>
+
+<script>
+(function(){
+  /* personalization: ?n=<first name>&t=<meeting ISO or epoch ms>&r=<rep>&src=<message id> */
+  var P = new URLSearchParams(location.search), $ = function(id){ return document.getElementById(id); };
+  var clean = function(s, n){ return (s || '').replace(/[<>"]/g, '').trim().slice(0, n); };
+  var name = clean(P.get('n'), 30), rep = clean(P.get('r'), 40), tRaw = P.get('t'), src = clean(P.get('src'), 30) || 'direct';
+  var when = null;
+  if (tRaw){ var d = /^\d{10,13}$/.test(tRaw) ? new Date(+tRaw < 1e12 ? +tRaw * 1000 : +tRaw) : new Date(tRaw); if (!isNaN(d)) when = d; }
+  var DAYS = ['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+  function hm(d){ return d.toLocaleTimeString('he-IL', {hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Jerusalem'}); }
+  function ymd(d){ return d.toLocaleDateString('en-CA', {timeZone: 'Asia/Jerusalem'}); }
+  function rel(d){
+    var today = ymd(new Date()), tmr = ymd(new Date(Date.now() + 864e5)), k = ymd(d);
+    if (k === today) return 'היום ב־' + hm(d);
+    if (k === tmr) return 'מחר ב־' + hm(d);
+    var wd = new Date(d.toLocaleString('en-US', {timeZone: 'Asia/Jerusalem'})).getDay();
+    return 'ביום ' + DAYS[wd] + ' ' + d.toLocaleDateString('he-IL', {day: 'numeric', month: 'numeric', timeZone: 'Asia/Jerusalem'}) + ' ב־' + hm(d);
+  }
+  if (name) $('hName').textContent = name + ', ';
+  if (when){
+    var r = rel(when);
+    $('barTxt').textContent = 'השיחה שלך ' + r + (rep ? ' עם ' + rep : '');
+    $('okTxt').textContent = 'השיחה שלך נקבעה ל' + r.replace(/^ב/, '');
+    $('stepCall').textContent = 'השיחה · ' + r;
+    $('wWhen').textContent = r;
+    $('fWhen').textContent = r.indexOf('היום') === 0 ? 'היום' : (r.indexOf('מחר') === 0 ? 'מחר' : 'בשיחה');
+    var end = new Date(when.getTime() + 45 * 6e4), f = function(x){ return x.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
+    $('calBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('שיחת התאמה · מועדון האיקומרס של אביב מלכה') + '&dates=' + f(when) + '/' + f(end) + '&details=' + encodeURIComponent('לפני השיחה: ' + location.href.split('#')[0]);
+    $('whenBox').hidden = false;
+  }
+  if (rep) $('wRep').textContent = rep;
+
+  /* WhatsApp: questions go to the team; share sends this page to a partner */
+  var WA = 'https://wa.me/972539415600?text=', page = location.origin + location.pathname;
+  var q = encodeURIComponent('היי, קבעתי שיחת התאמה' + (when ? ' ל' + rel(when).replace(/^ב/, '') : '') + ' ויש לי שאלה לפני:');
+  $('waBtn').href = $('waSticky').href = WA + q;
+  $('shareBtn').href = 'https://wa.me/?text=' + encodeURIComponent('קבעתי שיחה עם הצוות של אביב מלכה על המועדון. תסתכל/י על זה לפני, ובוא/י נעשה את השיחה ביחד: ' + page + (tRaw ? '?t=' + encodeURIComponent(tRaw) : ''));
+
+  /* prep checklist is remembered on this device */
+  [].forEach.call(document.querySelectorAll('.chk input'), function(c){
+    var k = 'meet_' + c.getAttribute('data-k'); try { c.checked = localStorage.getItem(k) === '1'; } catch(e){}
+    c.onchange = function(){ try { localStorage.setItem(k, c.checked ? '1' : '0'); } catch(e){} track('check_' + c.getAttribute('data-k')); };
+  });
+
+  /* light tracking: Meta pixel custom events (page, section seen, video played) */
+  function track(ev){ try { window.fbq && fbq('trackCustom', 'Meet', {ev: ev, src: src}); } catch(e){} }
+  track('view');
+  if ('IntersectionObserver' in window){
+    var seen = {}, io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting && !seen[e.target.id]){ seen[e.target.id] = 1; track('see_' + e.target.id); } }); }, {threshold: .35});
+    ['call','maayan','students','9days','why','tour','prep'].forEach(function(id){ var el = $(id); if (el) io.observe(el); });
+  }
+
+  /* sticky after the hero */
+  var st = $('sticky'), hero = document.querySelector('.hero .steps');
+  function onScroll(){ st.classList.toggle('on', hero.getBoundingClientRect().bottom < 0); }
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+  /* lightbox: videos only play on click, screenshots zoom */
+  var lb = $('lb'), lbIn = $('lbIn');
+  function close(){ lb.classList.remove('on'); lbIn.innerHTML = ''; }
+  lb.addEventListener('click', function(e){ if (e.target === lb || e.target.classList.contains('x')) close(); });
+  addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[data-v]'); if (a) track('open_' + a.getAttribute('data-v'));
+    var p = e.target.closest && e.target.closest('.play');
+    if (p){
+      track('play_' + (p.getAttribute('data-v') || ''));
+      var tall = p.hasAttribute('data-tall');
+      if (p.getAttribute('data-local')){
+        if (p.closest('#maayanBox')){ p.parentNode.innerHTML = '<video src="' + p.getAttribute('data-local') + '" controls autoplay playsinline></video>'; return; }
+        lbIn.innerHTML = '<div class="v tall"><video src="' + p.getAttribute('data-local') + '" controls autoplay playsinline></video></div>';
+      } else {
+        lbIn.innerHTML = '<div class="v' + (tall ? ' tall' : '') + '"><iframe src="https://fast.wistia.net/embed/iframe/' + p.getAttribute('data-w') + '?autoPlay=true&playerColor=F2B705" allow="autoplay; fullscreen" allowfullscreen></iframe></div>';
+      }
+      lb.classList.add('on'); return;
+    }
+    var im = e.target.closest && e.target.closest('.shot, .wall img, .me img');
+    if (im){ lbIn.innerHTML = '<img src="' + im.src + '" alt="">'; lb.classList.add('on'); }
+  });
+})();
+</script>
+</body>
+</html>
