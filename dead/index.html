@@ -22,10 +22,12 @@ h1,h2,h3{margin:0;text-wrap:balance;font-weight:900;line-height:1.14}
 h1{font-size:clamp(36px,8.4vw,64px)}
 h2{font-size:clamp(27px,5.8vw,42px);margin:0 0 14px}
 h3{font-size:20px;line-height:1.3}
-em{font-style:normal;background:linear-gradient(180deg,transparent 58%,#FFE07A 58%);padding:0 3px}
+em{font-style:normal;background:linear-gradient(180deg,transparent 62%,#FFE07A 62%,#FFE07A 92%,transparent 92%);padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h1 em{background:linear-gradient(180deg,transparent 60%,#FFE07A 60%,#FFE07A 88%,transparent 88%)}
 s{text-decoration-color:var(--bad);text-decoration-thickness:3px}
 .eye{display:inline-block;color:var(--gold2);font-weight:800;font-size:13.5px;letter-spacing:.14em;margin:0 0 8px}
 .lead{color:var(--mute);font-size:clamp(17px,4vw,20px);margin:0 0 20px;text-wrap:balance}
+.lead.nw{margin-left:auto;margin-right:auto}
 section{padding:64px 0 0}
 .c{text-align:center}
 .bar{position:sticky;top:0;z-index:50;background:var(--night);color:#fff;font-size:14.5px;font-weight:700;text-align:center;padding:9px 12px}
@@ -63,8 +65,8 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
 .dva li b{display:block;font-size:17.5px}
 .dva li span{color:var(--mute);font-size:15px}
 /* videos */
-.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.vt{position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.vg{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.vt{flex:0 0 calc((100% - 36px)/4);position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/16}
 .vt .play:after{width:54px;height:54px;margin:-27px 0 0 -27px;background-size:24px}
 .vt .cap{position:absolute;inset:auto 0 0 0;padding:40px 12px 12px;background:linear-gradient(0deg,rgba(0,0,0,.88),transparent);color:#fff;pointer-events:none}
 .vt .cap b{display:block;font-size:16px;line-height:1.2}
@@ -115,7 +117,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
   .wall{columns:2 150px;column-gap:10px}
   .wall figure{margin:0 0 10px}
   .wall figcaption{font-size:13px;padding:8px 10px 10px}.wall figcaption b{font-size:14.5px}
-  .vg{grid-template-columns:repeat(2,1fr)}
+  .vg{gap:10px}.vt{flex-basis:calc((100% - 10px)/2)}
 }
 </style>
 </head>
@@ -127,7 +129,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
   <div class="hero">
     <span class="eye" id="hi">בלי פילטרים</span>
     <h1><span class="q">שמעת ש"איקומרס מת"?</span>אז תסתכל <em>למטה.</em></h1>
-    <p class="lead nw" style="margin-top:14px">5 דקות של תשובה ישירה ממני. ומתחת, <b id="cnt">עשרות</b> תלמידים עם מספרים אמיתיים. תחליט בעצמך.</p>
+    <p class="lead nw" style="margin-top:16px">5 דקות של תשובה ישירה ממני. ומתחת, <b id="cnt">עשרות</b> תלמידים עם מספרים אמיתיים. תחליט בעצמך.</p>
     <div class="hv" id="heroV"></div>
     <div class="nums">
       <div><b>$19M</b><small>מכירות בחנויות שבניתי</small></div>
@@ -139,7 +141,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
 
   <!-- WHAT DIED / WHAT'S ALIVE -->
   <section id="dead">
-    <div class="c"><span class="eye">בכנות</span><h2>כן, משהו מת. <em>רק לא מה שחשבת.</em></h2><p class="lead nw">מי שאומר "איקומרס מת" בדרך כלל ניסה את מה שבאמת מת. וזה ההבדל.</p></div>
+    <div class="c"><span class="eye">בכנות</span><h2>כן, משהו מת.<br><em>רק לא מה שחשבת.</em></h2><p class="lead nw">מי שאומר "איקומרס מת" בדרך כלל ניסה את מה שבאמת מת. וזה ההבדל.</p></div>
     <div class="dva">
       <div class="d">
         <h3>💀 מה באמת מת</h3>
@@ -229,7 +231,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
 <!-- 9 DAYS -->
 <div class="band" id="9days">
   <span class="eye" style="color:var(--gold)">"זה עוד עובד ב־2026?"</span>
-  <h2>חנות ריקה. 9 ימי עבודה. <em>מול המצלמה.</em></h2>
+  <h2>חנות ריקה. 9 ימי עבודה.<br><em>מול המצלמה.</em></h2>
   <p class="lead nw">פתחתי מותג חדש מאפס ותיעדתי כל יום: החנות, המודעות והמספרים האמיתיים. לא רק את הימים הטובים.</p>
   <a class="d9" href="https://avivmalka123.github.io/skira/?src=dead" target="_blank" rel="noopener" data-v="9days"><img src="https://avivmalka123.github.io/skira/img/day1.jpg" alt="יום 1: חנות ריקה" loading="lazy"><span>▶ להתחיל מיום 1</span></a>
 </div>
@@ -237,7 +239,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
 <main class="w">
   <section>
     <div class="me">
-      <img src="https://avivmalka123.github.io/club/img/aviv-19m.jpg" alt="אביב מלכה" loading="lazy">
+      <img src="https://avivmalka123.github.io/club/img/aviv-desk.jpg" alt="אביב מלכה" loading="lazy">
       <div>
         <span class="eye">מי אני</span>
         <p><b>אביב מלכה.</b> ‎$19M במכירות בחנויות ובמותגים שבניתי, 15 שנה בתחום, ומעל 650 יזמים בקהילה שלי.</p>
