@@ -276,6 +276,13 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
     hv.innerHTML = '<img src="https://avivmalka123.github.io/club/img/aviv-desk.jpg" alt="אביב מלכה"><div class="soon"><small>טיוטה</small>כאן ייכנס הסרטון של אביב</div>';
   }
 
+  /* ?play=maayan|nivin|roi|gandi|earlier|home|dina opens that testimonial right away (links from the post-call WhatsApp days 3-4) */
+  var autoPlay = clean(P.get('play'), 20);
+  if (autoPlay) setTimeout(function(){
+    var b = document.querySelector('.vt .play[data-v="' + autoPlay + '"]');
+    if (b){ b.closest('.vt').scrollIntoView({block: 'center'}); b.click(); }
+  }, 400);
+
   var proofs = document.querySelectorAll('.wall figure').length + document.querySelectorAll('.vg .vt').length;
   $('cnt').textContent = proofs;
 
