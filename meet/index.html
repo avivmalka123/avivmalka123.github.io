@@ -426,6 +426,9 @@ section[id],div[id].band{scroll-margin-top:56px}
   var q = encodeURIComponent('היי, קבעתי שיחת התאמה' + (when ? ' ל' + rel(when).replace(/^ב/, '') : '') + ' ויש לי שאלה לפני:');
   $('waBtn').href = $('waSticky').href = WA + q;
 
+  /* meeting-day message (src=w3) lands on #tour: put Maayan's story and the VSL right after it, so one link covers both videos */
+  if (src === 'w3' && $('tour') && $('maayan') && $('prep')){ $('tour').after($('maayan')); $('maayan').after($('prep')); }
+
   /* light tracking: Meta pixel custom events (page, section seen, video played) */
   function track(ev){ try { window.fbq && fbq('trackCustom', 'Meet', {ev: ev, src: src}); } catch(e){} }
   track('view');
