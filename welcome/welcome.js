@@ -59,6 +59,8 @@
     ".wc-chk{display:flex;gap:10px;align-items:center;font-size:16.5px;margin-top:14px;cursor:pointer}" +
     ".wc-chk input{width:22px;height:22px;accent-color:#f5c542}" +
     ".wc-ltr{direction:ltr;unicode-bidi:isolate}" +
+    "#wc-root h2,#wc-root p,#wc-root a,#wc-root button,#wc-root input,#wc-root textarea,#wc-root label{font-family:Heebo,Arial,sans-serif;letter-spacing:normal;text-transform:none}" +
+    "#wc-root h2.wc-h{color:#fff;font-weight:900}#wc-root .wc-g{color:#f5c542}#wc-root .wc-card h4{color:#f5c542}" +
     "@media(max-width:420px){.wc-h{font-size:26px}.wc-q{font-size:21px}}";
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
