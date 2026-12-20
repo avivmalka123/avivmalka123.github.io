@@ -1,4 +1,4 @@
-/* webinar-live: daily broadcast at 20:00 Israel time, Sun–Thu + Saturday night (no Friday).
+/* webinar-live: daily broadcast at 20:00 Israel time, Sun–Wed + Saturday night (no Thursday since 23.12.2026, no Friday).
    Aviv 26.11.2026: countdown above the Kajabi form that resets every day at 20:00,
    and the "מתי זה קורה?" line + "ביום שלישי הקרוב" text follow the same next broadcast.
    Same rule as Make scenario 3630866 (variable "תאריך"). */
@@ -16,7 +16,7 @@
   function next() {
     var n = ilNow(), t = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate(), HOUR, 0, 0));
     if (n >= t) t = new Date(t.getTime() + 864e5);
-    if (t.getUTCDay() === 5) t = new Date(t.getTime() + 864e5); // no Friday broadcast
+    while (t.getUTCDay() === 4 || t.getUTCDay() === 5) t = new Date(t.getTime() + 864e5); // no Thursday (from 23.12.2026) / Friday broadcast
     var dd = Math.round((Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate()) - Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate())) / 864e5);
     var dow = t.getUTCDay();
     var rel = dd === 0 ? (dow === 6 ? 'הערב, במוצאי שבת' : 'היום') : dd === 1 ? (dow === 6 ? 'מחר, במוצאי שבת' : 'מחר') : (dow === 6 ? 'במוצאי שבת' : 'ביום ' + DAYS[dow]);

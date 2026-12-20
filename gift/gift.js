@@ -72,10 +72,10 @@
       '<span class="go" aria-hidden="true">←</span></a>';
   }
 
-  /* the next webinar, Israel time: 20:00 every day except Friday */
+  /* the next webinar, Israel time: 20:00 every day except Thursday and Friday (since 23.12.2026) */
   function nextWebinar(now){
     var d = new Date((now || new Date()).toLocaleString('en-US', {timeZone: 'Asia/Jerusalem'})), day = d.getDay(), late = d.getHours() >= 20;
-    if (day === 5 || (day === 4 && late)) return 'במוצאי שבת';
+    if (day === 4 || day === 5 || (day === 3 && late)) return 'במוצאי שבת'; // no Thursday (from 23.12.2026) / Friday broadcast
     return late ? 'מחר' : 'הערב';
   }
 
