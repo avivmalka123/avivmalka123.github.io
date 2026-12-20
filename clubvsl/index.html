@@ -912,7 +912,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
       var TR = TIERS ? tierOf() : null;
       var summary = (TR ? TR.line + '\n\n' : '') + 'שאלון התאמה למועדון, ' + where + '\n' + name + ' · ' + phone + '\n\n' + L2;
       var full = {source: 'course-readiness', stage: 'full', submitted_at: stamp(), name: name, phone: phone, score: '', profile: TR ? TR.label : 'בדיקת התאמה', answers: Q.map(function(q, i){ return {q: q.k, a: A[i] || ''}; }), summary: summary};
-      if (!sentFull && !QA) toDone({pre: '', source: 'club-vsl', name: name, phone: phone, profile: full.profile, summary: ''});   /* phone marked done → no reminder before the meeting */
+      if (!sentFull && !QA) toDone({pre: '', source: 'club-vsl', name: name, phone: phone, profile: full.profile, summary: (TR ? TR.line + '\n\n' : '') + L2});   /* phone marked done → no reminder before the meeting; summary → Fireberry pcfquizsummary → ToChat note (Aviv 20/12) */
       if (sentFull) {} else if (direct || !LID) toMake(full); else hold('finish', {full: {score: 0, profile: TR ? TR.label : 'בדיקת התאמה', summary: summary}}).catch(function(){ toMake(full); });
       sentFull = true;
       if (TR){ tierScreen(TR, name, phone); return; }
