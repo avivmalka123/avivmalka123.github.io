@@ -301,16 +301,26 @@
       return {t: 'warm', label: 'ליד פושר', line: '🟡 ליד פושר (' + miss.join(', ') + '): קיבל את דף קביעת הפגישה'};
     }
     function card(n, title, sub, attrs){ return '<' + (attrs.href ? 'a' : 'button type="button"') + ' class="tz-card"' + (attrs.href ? ' href="' + attrs.href + '" target="_blank" rel="noopener"' : '') + (attrs.go ? ' data-go="' + attrs.go + '"' : '') + '><i>' + n + '</i><span><b>' + title + '</b><small>' + sub + '</small></span></' + (attrs.href ? 'a' : 'button') + '>'; }
+    /* next live webinar: every day at 20:00 Israel time, no Friday. Same rule as webinar/live.js */
+    function nextWeb(){
+      var p = {}; new Intl.DateTimeFormat('en-GB', {timeZone: 'Asia/Jerusalem', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).formatToParts(new Date()).forEach(function(x){ p[x.type] = x.value; });
+      var d0 = Date.UTC(+p.year, +p.month - 1, +p.day), t = new Date(d0 + (+p.hour >= 20 ? 864e5 : 0));
+      if (t.getUTCDay() === 5) t = new Date(t.getTime() + 864e5);
+      var dd = Math.round((t.getTime() - d0) / 864e5), w = t.getUTCDay(), day = ['ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת'][w];
+      return (dd === 0 ? (w === 6 ? 'הערב, מוצאי שבת' : 'היום, יום ' + day) : dd === 1 ? (w === 6 ? 'מחר, מוצאי שבת' : 'מחר, יום ' + day) : (w === 6 ? 'מוצאי שבת' : 'יום ' + day)) + ' ' + t.getUTCDate() + '.' + (t.getUTCMonth() + 1) + ' בשעה 20:00';
+    }
     function tierScreen(TR, name, phone){
       var first = esc(name.split(' ')[0]);
       
       var REF = '?ref=hinam1-' + TR.t;
       if (TR.t === 'cold'){
-        box.innerHTML = '<div class="ls-res"><p class="lab">השאלון התקבל</p><h3>תודה ' + first + ', קיבלנו את התשובות</h3>' +
-          '<p class="tz-p">מישהו מהצוות יעבור על התשובות שלך ויחזור אליך בוואטסאפ. בינתיים, אלה הדברים ששווה לראות לפני השיחה:</p>' +
-          '<div class="tz-cards">' + card(1, 'איך עובד המועדון', 'הסרטון המלא: מה עושים במועדון בפועל, 17 דקות', {href: 'https://www.avivmalka.com/club-vsl' + REF}) +
-          card(2, 'הוובינר החינמי הקרוב', 'איך בונים חנות אונליין, צעד אחרי צעד', {href: 'https://www.avivmalka.com/webinar-live' + REF}) + '</div>' +
-          '<a class="ls-btn wa" href="' + WA_COLD + '" target="_blank" rel="noopener">רוצה לדבר כבר עכשיו? שלח הודעה</a></div>';
+        box.innerHTML = '<div class="ls-res"><p class="lab">השאלון התקבל</p><h3>תודה ' + first + ', הצעד הבא שלך הוא הוובינר החינמי</h3>' +
+          '<p class="tz-p">שידור חי בזום, עם שאלות ותשובות.<br>השידור הקרוב:<br><b>' + nextWeb() + '</b></p>' +
+          '<a class="ls-btn" id="tzWeb" href="https://www.avivmalka.com/webinar-live' + REF + '" target="_blank" rel="noopener">לשמור לי מקום בוובינר</a>' +
+          '<p class="tz-p" style="margin:26px auto 12px">עד השידור, שווה לראות:</p>' +
+          '<div class="tz-cards">' + card(1, 'איך עובד המועדון', 'הסרטון המלא: מה עושים במועדון בפועל, 17 דקות', {href: 'https://www.avivmalka.com/club-vsl' + REF}) + '</div>' +
+          '<a class="tz-link" id="tzWa" href="' + WA_COLD + '" target="_blank" rel="noopener">מעדיף לדבר איתנו? כתוב לנו בוואטסאפ</a></div>';
+        $('tzWa').onclick = function(){ window.cvTrack && cvTrack('wa'); };
       } else {
         box.innerHTML = '<div class="ls-res"><p class="lab">עברת לשלב הבא</p><h3>' + first + ', בוא נקבע את שיחת ההתאמה</h3>' +
           '<p class="tz-sub">לפי התשובות שלך, יש התאמה לשלב הבא: שיחת התאמה אישית, בלי עלות ובלי התחייבות. בוחרים יום ושעה שנוחים לך, וזהו.</p>' +
