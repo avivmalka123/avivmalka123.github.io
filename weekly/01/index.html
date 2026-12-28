@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>הסקירה השבועית של אביב מלכה</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="סוכריות גומי, ספוג שנזרק לקופסה, ומה אפשר ללמוד מזה">
+<meta property="og:description" content="הסקירה השבועית של אביב מלכה. ארבע דקות.">
+<meta property="og:image" content="https://avivmalka123.github.io/weekly/01/poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<!-- Meta Pixel: real visits only, never on a local preview -->
+<script>if(!/^(localhost|127\.0\.0\.1|)$/.test(location.hostname)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2731672797072992');fbq('track','PageView')}</script>
+<style>
+:root{--bg:#FAF8F3;--card:#fff;--line:#E8E3D8;--ink:#121318;--mute:#5F6170;--gold2:#B56A00;--wa:#147A3D}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Heebo',Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+main{max-width:860px;margin:0 auto;padding:22px 18px 48px;text-align:center}
+.brand{font-weight:800;font-size:15px;color:var(--gold2);margin:0 0 12px}
+h1{font-size:clamp(28px,6.4vw,46px);line-height:1.15;font-weight:900;margin:0 auto 14px;max-width:18em;text-wrap:balance}
+p.sub{font-size:clamp(17px,3.6vw,20px);color:var(--mute);margin:0 auto;max-width:36em;text-wrap:balance}
+.player{position:relative;aspect-ratio:16/9;margin:22px 0 20px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(60,40,0,.45)}
+.player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--card)}
+.soon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;color:var(--mute);background:var(--card)}
+.soon[hidden]{display:none}
+.wa{display:inline-flex;align-items:center;justify-content:center;min-height:60px;width:100%;max-width:440px;padding:12px 26px;border-radius:14px;background:var(--wa);color:#fff;font-weight:800;font-size:21px;text-decoration:none;transition:background-color .15s}
+.wa:hover{background:#0F6331}
+.wa:focus-visible{outline:3px solid #121318;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">הסקירה השבועית · אביב מלכה</div>
+  <h1>סוכריות גומי, ספוג שנזרק לקופסה, ומה אפשר ללמוד מזה</h1>
+  <p class="sub">ארבעה סיפורים אמיתיים על אנשים שהתחילו בקטן, עם הכתבות על המסך.</p>
+  <p class="sub">ארבע דקות, ובסוף כמה מילים על מועדון האיקומרס.</p>
+  <div class="player">
+    <video id="v" controls playsinline preload="metadata" poster="poster.jpg" src="video.mp4" aria-label="הסקירה השבועית של אביב מלכה"></video>
+    <div class="soon" id="soon" hidden>הסרטון יעלה כאן בקרוב</div>
+  </div>
+  <a class="wa" id="wa" target="_blank" rel="noopener" href="#">דברו איתי בוואטסאפ</a>
+</main>
+<script>
+(function(){
+  /* next week: copy this folder to ../02, change WEEK, the texts, video.mp4 and poster.jpg */
+  var WEEK = '01', $ = function(i){ return document.getElementById(i); };
+  var MSG = 'היי אביב, ראיתי את הסרטון של הסקירה השבועית, ואני מעוניין לשמוע שוב על מועדון האיקומרס. אולי הגיע הזמן שאצטרף.';
+  function track(ev){ try { window.fbq && fbq('trackCustom', 'WeeklyReview', {ev: ev, week: WEEK}); } catch(e){} }
+  $('wa').href = 'https://wa.me/972525535537?text=' + encodeURIComponent(MSG);
+  $('wa').addEventListener('click', function(){ track('whatsapp'); });
+  track('view');
+  var v = $('v'), played = 0;
+  v.addEventListener('play', function(){ if (!played){ played = 1; track('play'); } });
+  function missing(){ v.hidden = true; $('soon').hidden = false; }
+  v.addEventListener('error', missing);
+  if (v.error) missing();
+})();
+</script>
+</body>
+</html>
