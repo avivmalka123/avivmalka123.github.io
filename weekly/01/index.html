@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>הסקירה השבועית של אביב מלכה</title>
+<!-- personal link id: read it, then take it out of the address before anything else loads -->
+<script>(function(){try{var q=new URLSearchParams(location.search),l=q.get('l');if(l===null)return;window.__lid=/^[A-Za-z0-9-]{1,40}$/.test(l)?l:'';q.delete('l');var r=q.toString();history.replaceState(null,'',location.pathname+(r?'?'+r:'')+location.hash)}catch(e){}})()</script>
 <meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:title" content="סוכריות גומי, ספוג שנזרק לקופסה, ומה אפשר ללמוד מזה">
 <meta property="og:description" content="הסקירה השבועית של אביב מלכה. ארבע דקות.">
 <meta property="og:image" content="https://avivmalka123.github.io/weekly/01/poster.jpg">
@@ -24,6 +27,7 @@ p.sub{font-size:clamp(17px,3.6vw,20px);color:var(--mute);margin:0 auto;max-width
 .player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--card)}
 .soon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;color:var(--mute);background:var(--card)}
 .soon[hidden]{display:none}
+.measure{font-size:15px;color:var(--mute);margin:-6px auto 20px;max-width:36em;text-wrap:balance}
 .wa{display:inline-flex;align-items:center;justify-content:center;min-height:60px;width:100%;max-width:440px;padding:12px 26px;border-radius:14px;background:var(--wa);color:#fff;font-weight:800;font-size:21px;text-decoration:none;transition:background-color .15s}
 .wa:hover{background:#0F6331}
 .wa:focus-visible{outline:3px solid #121318;outline-offset:3px}
@@ -39,6 +43,7 @@ p.sub{font-size:clamp(17px,3.6vw,20px);color:var(--mute);margin:0 auto;max-width
     <video id="v" controls playsinline preload="metadata" poster="poster.jpg" src="video.mp4" aria-label="הסקירה השבועית של אביב מלכה"></video>
     <div class="soon" id="soon" hidden>הסרטון יעלה כאן בקרוב</div>
   </div>
+  <p class="measure">כדי לדעת אם הסקירה מעניינת, אנחנו מודדים כמה ממנה נצפה. אם הגעתם מקישור אישי במייל, הצפייה נרשמת על שמכם.</p>
   <a class="wa" id="wa" target="_blank" rel="noopener" href="#">דברו איתי בוואטסאפ</a>
 </main>
 <script>
@@ -55,6 +60,39 @@ p.sub{font-size:clamp(17px,3.6vw,20px);color:var(--mute);margin:0 auto;max-width
   function missing(){ v.hidden = true; $('soon').hidden = false; }
   v.addEventListener('error', missing);
   if (v.error) missing();
+
+  /* how much was really watched: every second of the video counts once, and seeking does not count */
+  var API = 'https://weekly-watch.aviv1988.workers.dev/e', LID = window.__lid || '';
+  var SID = (Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2) + '00000000').slice(0, 16);
+  var seen = {}, secs = 0, last = null, wall = 0, sent = {}, top = '', topSecs = 0;
+  function post(e){
+    var b = JSON.stringify({l: LID, w: WEEK, s: SID, e: e, p: secs});
+    try { if (navigator.sendBeacon && navigator.sendBeacon(API, b)) return; } catch(x){}
+    try { fetch(API, {method: 'POST', body: b, keepalive: true, mode: 'no-cors'}).catch(function(){}); } catch(x){}
+  }
+  function once(e){ if (!sent[e]){ sent[e] = 1; top = e; topSecs = secs; post(e); } }
+  function tick(){
+    var t = v.currentTime, now = Date.now(), d = t - last;
+    if (last !== null && !v.seeking && d > 0 && d <= (now - wall) / 1000 * v.playbackRate + 1){
+      for (var i = Math.floor(last); i < Math.floor(t); i++) if (!seen[i]){ seen[i] = 1; secs++; }
+      if (secs >= 2) once('play');
+      var part = v.duration ? secs / v.duration : 0;
+      if (part >= .25) once('25');
+      if (part >= .5) once('50');
+      if (part >= .75) once('75');
+    }
+    last = v.seeking ? null : t; wall = now;
+  }
+  v.addEventListener('timeupdate', tick);
+  v.addEventListener('playing', function(){ last = v.currentTime; wall = Date.now(); });
+  v.addEventListener('seeking', function(){ last = null; });
+  v.addEventListener('ended', function(){ tick(); if (v.duration && secs / v.duration >= .9) once('end'); });
+  /* pausing or leaving the page: update the seconds on the last step reached */
+  function flush(){ if (top && top !== 'open' && secs > topSecs){ topSecs = secs; post(top); } }
+  v.addEventListener('pause', function(){ tick(); flush(); });
+  document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'hidden') flush(); });
+  window.addEventListener('pagehide', flush);
+  once('open');
 })();
 </script>
 </body>
