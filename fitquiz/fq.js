@@ -49,7 +49,7 @@
     if (!swap()) document.addEventListener('DOMContentLoaded', swap); }
 
   function fit(where){
-    var WA = 'https://wa.me/972525535537?text=' + encodeURIComponent('היי אביב, אני רוצה לעבור התאמה למועדון האיקומרס ולקבוע שיחת זום.');
+    var WA = 'https://wa.me/972528475377?text=' + encodeURIComponent('היי הגעתי ' + (/live-record/.test(location.pathname) ? 'מהקלטת השידור' : 'מהסיור במועדון') + ' ואשמח לתאם שיחה');
     var Q = [
       {k: 'מצב היום', q: 'איפה אתה עומד היום בעולם האיקומרס?', o: [['🌱', 'מתחיל לגמרי, עוד לא ממש מבין איך זה עובד'], ['📚', 'מבין את הבסיס, אבל עוד לא פתחתי חנות'], ['🛍️', 'פתחתי חנות, אבל עוד אין מכירות משמעותיות'], ['📈', 'יש לי חנות שמוכרת, ואני רוצה להגדיל אותה'], ['🏢', 'יש לי עסק אחר, ואני רוצה להוסיף מכירות אונליין']]},
       {k: 'למה עכשיו', q: 'מה קרה שהחלטת להתעניין בתחום הזה דווקא עכשיו?', o: [['💼', 'אני חווה משבר תעסוקתי'], ['📉', 'אני מתמודד עם קושי תזרימי'], ['🕊️', 'אני מרגיש שאין לי מספיק חופש היום'], ['🌍', 'הבנתי שהעולם הולך לכיוון הזה, ואני לא רוצה להישאר מאחור'], ['🤷', 'אין שום סיבה מיוחדת']]},
@@ -168,7 +168,7 @@
     /* ===== hot / warm / cold (Aviv 24.11) ===== */
     var TIERS = !!CFG.TIERS || /[?&]cal=1\b/.test(location.search);
     var BOOK = 'https://aviv.webi-web.com/book';
-    var WA_COLD = 'https://wa.me/972539415600?text=' + encodeURIComponent('היי, אני רוצה לעבור התאמה למועדון האיקומרס ולקבוע שיחת זום.');
+    var WA_COLD = 'https://wa.me/972528475377?text=' + encodeURIComponent('היי הגעתי ' + (/live-record/.test(location.pathname) ? 'מהקלטת השידור' : 'מהסיור במועדון') + ' ויש לי שאלה');
     function ans(k){
       for (var i = 0; i < N; i++) if (Q[i].k === k){
         var q = Q[i]; if (!q.o || !A[i]) return -1;
@@ -187,7 +187,7 @@
       if (dec === 3) cold.push('ההחלטה לא בידיים שלו');
       if (rdy === 3) cold.push('רק בודק');
       if (zm === 2) cold.push('לא בטוח שרוצה שיחה');
-      if (cold.length) return {t: 'cold', label: 'ליד קר', line: '⚪ ליד קר (' + cold.join(', ') + '): קיבל תכנים + וואטסאפ ל־053-9415600'};
+      if (cold.length) return {t: 'cold', label: 'ליד קר', line: '⚪ ליד קר (' + cold.join(', ') + '): קיבל תכנים + וואטסאפ ל־052-8475377'};
       var miss = [];
       if (!(bud >= 1 && bud <= 4)) miss.push('תקציב עד 5,000');
       if (!(rdy === 0 || rdy === 1)) miss.push('מוכנות 50%');

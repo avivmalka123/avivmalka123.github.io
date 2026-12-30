@@ -191,7 +191,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
         video: {vid: 'mar6sKuvtJMwsUSJ'},
         tools: [['🛍️', 'בניית החנות שלכם בחינם', 'תבנית חנות מוכנה ומוצרים להעלאה לשופיפיי', 'https://www.avivmalka.com/free-store', 'לבנייה ←'],
                 ['🤖', 'הבוט למציאת מוצרים', 'סוכן GPT שעוזר לכם למצוא מוצר מנצח', 'https://chatgpt.com/g/g-6860eaaecc108191a6f5a1f5efe3a3b1-mmn-mvtsr-rshvn-bdrvpshypyng', 'לבוט ←']],
-        wa: 'https://wa.me/972539415600?text=' + encodeURIComponent('היי, צפיתי בקורס החינמי של אביב ואשמח לשמוע על המשך ליווי')},
+        wa: 'https://wa.me/972528475377?text=' + encodeURIComponent('היי, צפיתי בקורס החינמי של אביב ואשמח לשמוע על המשך ליווי')},
     2: {pill: 'שיעור 2', title: 'למה 90% מהאנשים <em>נופלים</em> בקורסים דיגיטליים', sub: 'ומה עליכם לעשות כדי לא להיות כמו אותם האנשים.',
         video: {yt: 'cCz0oGBcDIY'}, next: ['בשיעור הבא', 'איך מקימים חנות דיגיטלית מאפס, בלי ידע קודם', 'בעזרת בינה מלאכותית שתקצר לכם את הדרך, ותייצר לכם מודל דומה לחנות שמייצרת 100,000 ש״ח בחודש.'], href: BASE + '3'},
     3: {pill: 'שיעור 3', title: 'איך להקים חנות דיגיטלית מאפס <em>עם בינה מלאכותית</em>', sub: 'בלי ידע קודם, עם מודל דומה לחנות שמייצרת 100,000 ש״ח בחודש.',
@@ -202,7 +202,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
         next: ['בשיעור הבא, האחרון', 'הצעד הבא שלך', 'איך ממשיכים מכאן לחנות שמוכרת, ומה מפריד בין מי שמצליח למי שנשאר בחוץ.'], href: BASE + '5'},
     5: {pill: 'שיעור 5 · סיום', title: 'חשוב לי <em>שתדעו מראש</em>', sub: 'אחוזי ההצלחה שלנו מטורפים, ואנחנו רוצים לשמר אותם.',
         video: {yt: 'eD0cN1hTcsU'}, final: true,
-        href: 'https://api.whatsapp.com/send/?phone=972525535537&text=%D7%94%D7%99%D7%99+%D7%90%D7%91%D7%99%D7%91+%D7%A1%D7%99%D7%99%D7%9E%D7%AA%D7%99+%D7%9C%D7%A6%D7%A4%D7%95%D7%AA+%D7%91%D7%A7%D7%95%D7%A8%D7%A1+%D7%91%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F+%D7%94%D7%A1%D7%92%D7%95%D7%A8+%D7%95%D7%90%D7%A0%D7%99+%D7%A8%D7%95%D7%A6%D7%94+%D7%9C%D7%93%D7%91%D7%A8+%D7%90%D7%99%D7%AA%D7%9A+%D7%9C%D7%92%D7%91%D7%99+%D7%94%D7%9E%D7%A9%D7%9A+%D7%AA%D7%94%D7%9C%D7%99%D7%9A+%D7%90%D7%99%D7%A9%D7%99&type=phone_number&app_absent=0'}
+        href: 'https://api.whatsapp.com/send/?phone=972528475377&text=%D7%94%D7%99%D7%99+%D7%90%D7%91%D7%99%D7%91+%D7%A1%D7%99%D7%99%D7%9E%D7%AA%D7%99+%D7%9C%D7%A6%D7%A4%D7%95%D7%AA+%D7%91%D7%A7%D7%95%D7%A8%D7%A1+%D7%91%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F+%D7%94%D7%A1%D7%92%D7%95%D7%A8+%D7%95%D7%90%D7%A0%D7%99+%D7%A8%D7%95%D7%A6%D7%94+%D7%9C%D7%93%D7%91%D7%A8+%D7%90%D7%99%D7%AA%D7%9A+%D7%9C%D7%92%D7%91%D7%99+%D7%94%D7%9E%D7%A9%D7%9A+%D7%AA%D7%94%D7%9C%D7%99%D7%9A+%D7%90%D7%99%D7%A9%D7%99&type=phone_number&app_absent=0'}
   };
   var ST = {
     roi: ['רואי', '118,000 ש״ח בחצי שנה', 'בלי ניסיון בתחום, לא ידע מאיפה מתחילים', 'חנות שמוכרת כל יום'],
@@ -229,7 +229,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
   /* lesson 5: readiness test (5 questions → personal score → WhatsApp with the answers prefilled) */
   function readiness(waHref, where){
     where = where || 'שיעור 5 בקורס החינמי';
-    var WA = 'https://wa.me/972525535537?text=';
+    var WA = 'https://wa.me/972528475377?text=';
     /* 7 questions (22.10, Aviv's pre-sales-call PDF merged in). Max weights add up to 100. */
     var Q = [
       {k: 'למה עכשיו', q: 'מה קרה שהחלטת להתעניין בתחום הזה דווקא עכשיו?', o: [['💼', 'אני חווה משבר תעסוקתי', 15], ['📉', 'אני מתמודד עם קושי תזרימי', 15], ['🕊️', 'אני מרגיש שאין לי מספיק חופש היום', 14], ['🌍', 'הבנתי שהעולם הולך לכיוון הזה, ואני לא רוצה להישאר מאחור', 13], ['🤷', 'אין שום סיבה מיוחדת', 3]],
@@ -310,12 +310,12 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
       var score = Math.min(100, A.reduce(function(s, a){ return s + a.v; }, 0));
       var mx = function(i){ return Math.max.apply(null, Q[i].o.map(function(o){ return o[2]; })); };
       var low = 0; A.forEach(function(a, i){ if (a.v / mx(i) < A[low].v / mx(low)) low = i; });
-      var tier = score >= 75 ? ['אתה מוכן. באמת.', 'יש לך את הזמן, את הרצון ואת הבסיס. מי שמגיע לציון כזה בדרך כלל לא צריך עוד מידע, הוא צריך תוכנית ומישהו שיחזיק איתו את הקצב.', 'שלח לאביב את התוצאה, ובוא נבנה לך תוכנית']
-        : score >= 50 ? ['אתה קרוב. נשאר דבר אחד.', 'הבסיס קיים. יש נקודה אחת שעוצרת אותך, וברגע שהיא נפתרת הדרך פתוחה.', 'שלח לאביב את התוצאה, ונפתור את זה יחד']
-        : ['עוד לא הזמן, וזה בסדר.', 'כרגע חסרים כמה דברים כדי להתחיל בצורה בטוחה. שיחה קצרה תעזור לך להבין מה הצעד הנכון בשבילך, בלי התחייבות.', 'שלח לאביב את התוצאה, ונמצא לך את הצעד הנכון'];
+      var tier = score >= 75 ? ['אתה מוכן. באמת.', 'יש לך את הזמן, את הרצון ואת הבסיס. מי שמגיע לציון כזה בדרך כלל לא צריך עוד מידע, הוא צריך תוכנית ומישהו שיחזיק איתו את הקצב.', 'שלח לנו את התוצאה, ובוא נבנה לך תוכנית']
+        : score >= 50 ? ['אתה קרוב. נשאר דבר אחד.', 'הבסיס קיים. יש נקודה אחת שעוצרת אותך, וברגע שהיא נפתרת הדרך פתוחה.', 'שלח לנו את התוצאה, ונפתור את זה יחד']
+        : ['עוד לא הזמן, וזה בסדר.', 'כרגע חסרים כמה דברים כדי להתחיל בצורה בטוחה. שיחה קצרה תעזור לך להבין מה הצעד הנכון בשבילך, בלי התחייבות.', 'שלח לנו את התוצאה, ונמצא לך את הצעד הנכון'];
       var pr = PROF[A[2].j] || PROF[0], g = Q[low].gap;
       var lines = Q.map(function(q, i){ return q.k + ': ' + A[i].t; }).join('\n');
-      var msg = 'היי אביב סיימתי לצפות בקורס במועדון הסגור ואני רוצה לדבר איתך לגבי המשך תהליך אישי\n\nהפרופיל שלי: ' + pr[0] + ' ' + pr[1] + ' · מוכנות ' + score + '%\n' + lines;
+      var msg = 'היי סיימתי את הקורס החינמי ואשמח לשמוע על ליווי\n\nהפרופיל שלי: ' + pr[0] + ' ' + pr[1] + ' · מוכנות ' + score + '%\n' + lines;
       var summary = 'מבחן מוכנות, ' + where + ' (' + score + '%, ' + pr[0] + ')\n' + name + ' · ' + phone + '\n\n🔥 למה עכשיו: ' + A[0].t + '\n💸 אם כלום לא ישתנה: ' + A[3].t + '\n\n' + lines + '\n\nהכי חסר: ' + g[0];
       var full = {source: 'course-readiness', stage: 'full', submitted_at: new Date().toLocaleString('he-IL', {timeZone: 'Asia/Jerusalem'}), name: name, phone: phone, score: score, profile: pr[0], answers: Q.map(function(q, i){ return {q: q.k, a: A[i].t}; }), summary: summary};
       if (sentFull) {} else if (direct || !LID) toMake(full); else hold('finish', {full: {score: score, profile: pr[0], summary: summary}}).catch(function(){ toMake(full); });
@@ -340,7 +340,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
      13 questions (Daniel Mol's typeform structure, our own wording + our sales questions),
      then a Zoom-call screen with one WhatsApp button. Every answer goes to Aviv through Make. */
   function fit(where){
-    var WA = 'https://wa.me/972525535537?text=' + encodeURIComponent('היי אביב, אני רוצה לעבור התאמה למועדון האיקומרס ולקבוע שיחת זום.');
+    var WA = 'https://wa.me/972528475377?text=' + encodeURIComponent('היי מילאתי את השאלון בקורס החינמי ואשמח לתאם שיחה');
     var Q = [
       {k: 'מצב היום', q: 'איפה אתה עומד היום בעולם האיקומרס?', o: [['🌱', 'מתחיל לגמרי, עוד לא ממש מבין איך זה עובד'], ['📚', 'מבין את הבסיס, אבל עוד לא פתחתי חנות'], ['🛍️', 'פתחתי חנות, אבל עוד אין מכירות משמעותיות'], ['📈', 'יש לי חנות שמוכרת, ואני רוצה להגדיל אותה'], ['🏢', 'יש לי עסק אחר, ואני רוצה להוסיף מכירות אונליין']]},
       {k: 'למה עכשיו', q: 'מה קרה שהחלטת להתעניין בתחום הזה דווקא עכשיו?', o: [['💼', 'אני חווה משבר תעסוקתי'], ['📉', 'אני מתמודד עם קושי תזרימי'], ['🕊️', 'אני מרגיש שאין לי מספיק חופש היום'], ['🌍', 'הבנתי שהעולם הולך לכיוון הזה, ואני לא רוצה להישאר מאחור'], ['🤷', 'אין שום סיבה מיוחדת']]},
@@ -443,7 +443,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
     /* ===== hot / warm / cold (Aviv 24.11) ===== */
     var TIERS = true;
     var BOOK = 'https://aviv.webi-web.com/book';
-    var WA_COLD = 'https://wa.me/972539415600?text=' + encodeURIComponent('היי, אני רוצה לעבור התאמה למועדון האיקומרס ולקבוע שיחת זום.');
+    var WA_COLD = 'https://wa.me/972528475377?text=' + encodeURIComponent('היי הגעתי מהקורס החינמי ויש לי שאלה');
     function ans(k){
       for (var i = 0; i < N; i++) if (Q[i].k === k){
         var q = Q[i]; if (!q.o || !A[i]) return -1;
@@ -462,7 +462,7 @@ background:linear-gradient(180deg,#FFD84D,var(--gold) 50%,var(--gold2));box-shad
       if (dec === 3) cold.push('ההחלטה לא בידיים שלו');
       if (rdy === 3) cold.push('רק בודק');
       if (zm === 2) cold.push('לא בטוח שרוצה שיחה');
-      if (cold.length) return {t: 'cold', label: 'ליד קר', line: '⚪ ליד קר (' + cold.join(', ') + '): קיבל תכנים + וואטסאפ ל־053-9415600'};
+      if (cold.length) return {t: 'cold', label: 'ליד קר', line: '⚪ ליד קר (' + cold.join(', ') + '): קיבל תכנים + וואטסאפ ל־052-8475377'};
       var miss = [];
       if (!(bud >= 1 && bud <= 4)) miss.push('תקציב עד 5,000');
       if (!(rdy === 0 || rdy === 1)) miss.push('מוכנות 50%');

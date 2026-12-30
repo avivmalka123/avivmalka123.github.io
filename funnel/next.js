@@ -6,7 +6,7 @@
 })();
 
 (function(){
-  var WA_NUMBER = '972525535537'; // Aviv's WhatsApp (confirm)
+  var WA_NUMBER = '972528475377'; // leads bot
   var $ = function(id){ return document.getElementById(id); };
   (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -43,9 +43,9 @@
     }
     if (step > Q.length){
       var lines = Q.map(function(q,i){ return '• ' + q.k + ': ' + ans[i]; }).join('\n');
-      var text = 'היי אביב, מילאתי את שאלון ההתאמה בדף אחרי הוובינר 👋\n' + lines + '\nאשמח לדבר.';
+      var text = 'היי מילאתי את השאלון בדף שאחרי הוובינר\n' + lines + '\nאשמח לדבר';
       $('nxStage').innerHTML = '<p class="nx-qt">קיבלנו ✅ תודה, ' + (lead.name || '') + '</p><p style="margin:0 0 18px;color:#5F6170">השאלון שלך אצלנו, ונחזור אליך בהקדם. רוצה להקדים? שלח לי הודעה, והתשובות שלך כבר כתובות בה.</p>'+
-        '<a class="nx-wa" target="_blank" rel="noopener" href="https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text) + '">💬 שליחה לאביב בוואטסאפ</a>';
+        '<a class="nx-wa" target="_blank" rel="noopener" href="https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text) + '">💬 שליחה אלינו בוואטסאפ</a>';
       return;
     }
     var q = Q[step], h = '<p class="nx-qt">' + q.q + '</p>';

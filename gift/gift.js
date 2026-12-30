@@ -7,7 +7,7 @@
   var UTM = 'utm_source=instagram&utm_medium=manychat&utm_campaign=follow-gift';
   var WEBINAR = 'https://www.avivmalka.com/webinar-live?' + UTM + '&utm_content=beginner';
   var TRAINING = 'https://www.avivmalka.com/copy-setup?' + UTM + '&utm_content=store-owner';
-  var WA = 'https://wa.me/972525535537?text=' + encodeURIComponent('היי אביב, הגעתי מהאינסטגרם ואשמח לדבר איתך 🙂');
+  var WA = 'https://wa.me/972528475377?text=' + encodeURIComponent('היי הגעתי מהמתנה באינסטגרם ויש לי שאלה');
 
   var root = document.getElementById('gift-root');
   if (!root) { root = document.createElement('div'); root.id = 'gift-root'; document.body.appendChild(root); }
@@ -89,7 +89,7 @@
     '<div class="paths">' +
     path('main', 'beginner', WEBINAR, '🚀', 'מתחילים באיקומרס מאפס', 'וובינר חי וחינמי', nextWebinar() + ' ב־20:00. איך בונים חנות אונליין שמכניסה כסף, צעד אחרי צעד.') +
     path('', 'store-owner', TRAINING, '📈', 'כבר יש לכם חנות פעילה', 'הדרכה: עוד 30% מכירות מאותו אתר', 'הדרכה חינמית עם שינויים שאפשר ליישם באתר כבר מחר.') +
-    path('wa', 'whatsapp', WA, '💬', 'רוצים לדבר איתי בפרטי', 'שלחו לי הודעה בוואטסאפ', 'כתבו לי מה אתם צריכים, ואני חוזר אליכם.') +
+    path('wa', 'whatsapp', WA, '💬', 'רוצים לדבר איתנו בפרטי', 'שלחו לנו הודעה בוואטסאפ', 'כתבו לנו מה אתם צריכים, ונחזור אליכם.') +
     '</div>' +
     '<p class="foot">אביב מלכה · מועדון האיקומרס</p></main>';
 

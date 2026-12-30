@@ -6,7 +6,7 @@
   var SHOPIFY_AFF = 'https://shopify.pxf.io/ZdgJ40';
   var PING_APP = 'https://apps.shopify.com/ping-ai';
   var PING_SETUP = 'https://pingai.org/setup/vn4QJ9uS';
-  var WA_HELP = 'https://wa.me/972539415600?text=' + encodeURIComponent('היי, פתחתי חנות דרך "פתחו חנות חינמית" ואשמח לעזרה');
+  var WA_HELP = 'https://wa.me/972528475377?text=' + encodeURIComponent('היי הגעתי מפתיחת החנות החינמית ואשמח לעזרה');
   var COURSE = 'https://www.avivmalka.com/course-hadira';
   var PX = '2210072352882860';
   var BG = '#FAF8F3';
