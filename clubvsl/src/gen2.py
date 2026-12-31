@@ -86,7 +86,9 @@ i0 = s.index('      <button class="vph" type="button" data-video="VSL_EMBED"')
 i1 = s.index('</button>', i0) + len('</button>')
 s = s[:i0] + ('      <p class="vwarn">שימו לב: הסרטון יוסר ברגע שכל המקומות יתמלאו</p>'   # Aviv 26.11: more Play clicks, red, right above the video
               '<div class="vph vreal" id="cvVsl"><span class="vsl-over"><b>תן לי 17 דקות.</b><span>בלי סיסמאות. ככה זה נראה מבפנים.</span></span>'
-              '<div id="cvPlayer" class="vplayer"></div></div>') + s[i1:]
+              '<div id="cvPlayer" class="vplayer"></div>'
+              '<div class="vcue" id="cvCue" aria-hidden="true"><button type="button" class="vcue-b"><span class="vcue-q"></span><b>לבדיקת התאמה<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></b></button>'
+              '<button type="button" class="vcue-x" aria-label="סגירה">×</button></div></div>') + s[i1:]   # in-video buttons (Aviv 31.12)
 
 # ---- reels: posters ----
 pass  # reel posters are set in the "voices" cards above
@@ -245,6 +247,13 @@ extra = '\n'.join(keep) + '''
 .vreal .vplayer>div{position:absolute !important;inset:0;padding-top:0 !important;height:100% !important}
 .vsl-over{transition:opacity .4s}
 .vreal.played .vsl-over{opacity:0}
+.vcue{position:absolute;z-index:6;left:50%;bottom:64px;display:flex;align-items:center;gap:6px;max-width:94%;transform:translate(-50%,14px);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s}
+.vcue.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.vcue-b{display:flex;align-items:center;gap:14px;border:0;cursor:pointer;background:#fff;color:#0A1428;border-radius:14px;padding:8px 18px 8px 8px;font:800 18px/1.2 var(--he);box-shadow:0 10px 30px rgba(0,0,0,.45);white-space:nowrap}
+.vcue-b b{display:inline-flex;align-items:center;gap:7px;background:var(--amb);color:#0A1428;border-radius:9px;padding:11px 15px;font-weight:900}
+.vcue-b svg{width:17px;height:17px}
+.vcue-x{flex:none;width:34px;height:34px;border:0;border-radius:50%;cursor:pointer;background:rgba(5,11,23,.72);color:#fff;font:700 21px/1 Arial,sans-serif;padding:0}
+@media (max-width:767px){.vcue{bottom:46px;gap:4px}.vcue-b{font-size:14px;gap:9px;padding:5px 11px 5px 5px;border-radius:12px}.vcue-b b{padding:9px 10px;gap:5px}.vcue-b svg{width:14px;height:14px}.vcue-x{width:30px;height:30px;font-size:18px}}
 .vph[style*="--poster"] .ph-in{background:var(--poster) center/cover no-repeat}
 .vph[style*="--poster"] .ph-in small{display:none}
 .vph[style*="--poster"] .ph-in::before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(5,11,23,.65))}
@@ -428,6 +437,25 @@ our = r'''
   qm.addEventListener('click', function(e){ if (e.target === qm) closeQuiz(); });
   addEventListener('keydown', function(e){ if (e.key === 'Escape' && qm.classList.contains('on')) closeQuiz(); });
   if (/[#&?](quiz|cvQuiz)\b/.test(location.hash + location.search)) setTimeout(function(){ window.cvOpenQuiz('url'); }, 600);
+
+  /* two buttons on the video itself (Aviv 31.12): 4:00 right after "אם אתה מזהה את עצמך בזה", 13:50 at the 135K result.
+     Each one shows for up to 40 seconds of watching, never blocks the video, and waits while the video is full screen.
+     The click pauses the video and opens the quiz; closing the quiz goes on from the same second. Counted as cta vid_400 / vid_1350. */
+  (function(){
+    var box = $('cvCue'), wrap = $('cvVsl'); if (!box || !wrap) return;
+    var CUES = [{at: 240, k: 'vid_400', q: 'מזהה את עצמך?', left: 40}, {at: 830, k: 'vid_1350', q: 'מתאים גם לך?', left: 40}];
+    var q = box.querySelector('.vcue-q'), cur = null, vid = null, last = 0, resume = false;
+    function fs(){ return !!(document.fullscreenElement || document.webkitFullscreenElement || (vid && vid.webkitDisplayingFullscreen)); }
+    function show(c){ if (cur === c) return; cur = c; if (c){ q.textContent = c.q; box.querySelector('.vcue-b').setAttribute('data-cta', c.k); } box.classList.toggle('on', !!c); box.setAttribute('aria-hidden', c ? 'false' : 'true'); }
+    document.addEventListener('timeupdate', function(e){ var v = e.target; if (!(wrap.contains(v)) || !v.duration || v.duration < 900) return; vid = v;
+      var t = v.currentTime, dt = t - last; last = t; if (fs()) return show(null);
+      var c = null; CUES.forEach(function(x){ if (x.left > 0 && t >= x.at && t < x.at + 180) c = x; });
+      if (c && c === cur && dt > 0 && dt < 2) c.left -= dt;
+      show(c && c.left > 0 ? c : null); }, true);
+    box.querySelector('.vcue-x').onclick = function(e){ e.stopPropagation(); if (cur) cur.left = 0; show(null); };
+    box.querySelector('.vcue-b').onclick = function(e){ e.stopPropagation(); var c = cur; if (!c) return; c.left = 0; resume = !!(vid && !vid.paused); try { vid.pause(); } catch(x){} show(null); window.cvOpenQuiz(c.k); };
+    new MutationObserver(function(){ if (resume && !qm.classList.contains('on')){ resume = false; try { var p = vid.play(); p && p.catch && p.catch(function(){}); } catch(x){} } }).observe(qm, {attributes: true, attributeFilter: ['class']});
+  })();
 
   /* voices feed: every card is on the page (images load lazily as you get near); each card fades in when it enters the screen */
   (function(){ var feed = $('vtFeed'); if (!feed || !('IntersectionObserver' in window)) return;
